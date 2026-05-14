@@ -1,0 +1,1159 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>London TKD — Advanced Classes Booklet v36</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--red:#E30513;--orange:#E84E1B;--black:#1C1C1B;--ch:#3A3A3A;--grey:#6F6F6E;
+  --light:#F4F4F3;--mid:#E8E8E6;--white:#fff;--gold:#C9A227;--gold-lt:#FDF8EC;--gold-dk:#8a6c10;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Lato',sans-serif;background:#a8a8a8;padding:60px 20px 80px;}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:var(--black);padding:10px 32px;display:flex;align-items:center;gap:18px;box-shadow:0 2px 14px rgba(0,0,0,.5);}
+.nl{font-weight:900;font-size:11px;letter-spacing:.24em;color:rgba(255,255,255,.38);text-transform:uppercase;}
+.nt{font-weight:900;font-size:22px;color:var(--orange);letter-spacing:.04em;margin-left:4px;}
+.nd{width:1px;height:26px;background:rgba(255,255,255,.12);}
+.nm{font-size:10.5px;font-weight:700;color:var(--grey);letter-spacing:.1em;text-transform:uppercase;}
+.nn{font-size:10.5px;color:rgba(255,255,255,.28);margin-left:auto;}
+.spreads{display:flex;flex-direction:column;align-items:center;gap:50px;}
+.sl{text-align:center;font-size:9.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:rgba(0,0,0,.26);margin-bottom:7px;}
+.spread{width:1240px;height:877px;display:flex;box-shadow:0 8px 40px rgba(0,0,0,.28);position:relative;overflow:hidden;}
+.spread::after{content:'';position:absolute;top:0;bottom:0;left:619px;width:2px;background:rgba(0,0,0,.08);pointer-events:none;z-index:50;}
+.page{width:620px;height:877px;flex-shrink:0;background:var(--white);position:relative;overflow:hidden;display:flex;flex-direction:column;}
+.jt{padding:22px 24px 0;margin-bottom:0;}
+.jt .a{font-size:27px;font-weight:300;color:var(--black);letter-spacing:-.01em;display:block;line-height:1;}
+.jt .b{font-size:27px;font-weight:900;color:var(--black);letter-spacing:-.01em;display:block;line-height:1.05;}
+.rule{width:30px;height:3px;background:var(--red);margin:8px 24px 12px;}
+.rule-gold{width:30px;height:3px;background:var(--gold);margin:8px 24px 12px;}
+.sec-head{display:flex;align-items:center;gap:10px;padding:14px 24px 8px;}
+.sec-num{background:var(--gold);color:var(--black);font-weight:900;font-size:11px;width:26px;height:26px;border-radius:2px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.sec-title{font-size:14px;font-weight:900;color:var(--black);text-transform:uppercase;letter-spacing:.06em;}
+.sec-sub{font-size:10px;color:var(--grey);margin-top:1px;}
+.gsec{background:var(--light);padding:11px 13px;margin-bottom:7px;border-left:3px solid var(--gold);}
+.gsec h3{font-size:11px;font-weight:900;color:var(--black);text-transform:uppercase;letter-spacing:.06em;margin-bottom:5px;}
+.gsec p{font-size:11px;color:var(--ch);line-height:1.6;}
+.gsec ul{list-style:none;padding:0;display:flex;flex-direction:column;gap:3px;margin-top:4px;}
+.gsec ul li{font-size:11px;color:var(--ch);padding-left:12px;position:relative;line-height:1.5;}
+.gsec ul li::before{content:'';position:absolute;left:3px;top:5.5px;width:4px;height:4px;border-radius:50%;background:var(--gold);}
+.grades{display:flex;gap:3px;margin:8px 0;}
+.grade{flex:1;text-align:center;padding:9px 4px;}
+.grade .gn{font-size:10px;font-weight:900;color:var(--white);text-transform:uppercase;letter-spacing:.08em;}
+.g-pass{background:var(--orange);}.g-merit{background:var(--red);}.g-dist{background:var(--black);}.g-gold{background:var(--gold);}
+.g-gold .gn{color:var(--black);}
+.mistakes{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0;}
+.mbox{padding:10px 12px;border-radius:2px;}
+.mbox.minor{background:var(--light);border-left:3px solid var(--gold);}
+.mbox.major{background:#FFF2F2;border-left:3px solid var(--red);}
+.mbox h4{font-size:10px;font-weight:900;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px;}
+.mbox.minor h4{color:var(--gold-dk);}.mbox.major h4{color:var(--red);}
+.mbox p{font-size:10.5px;color:var(--ch);line-height:1.5;}
+.tg-gold{width:100%;border-collapse:collapse;margin:5px 0;font-size:11px;}
+.tg-gold thead td{background:var(--gold);color:var(--black);font-size:8px;font-weight:900;letter-spacing:.13em;text-transform:uppercase;padding:6px 8px;}
+.tg-gold tbody tr{border-bottom:1px solid var(--mid);}.tg-gold tbody tr:nth-child(even) td{background:var(--gold-lt);}
+.tg-gold tbody td{padding:6px 8px;color:var(--ch);line-height:1.4;vertical-align:top;}
+.tg-gold tbody td:first-child{font-weight:700;color:var(--black);font-size:9.5px;}
+.pn{font-size:46px;font-weight:900;color:var(--black);line-height:.9;letter-spacing:-.02em;}
+.pl{font-size:11px;font-weight:700;color:var(--gold);letter-spacing:.04em;display:block;margin:5px 0 10px;}
+.pquote{background:var(--gold);padding:14px 16px;border-radius:3px;font-style:italic;font-size:11.5px;color:var(--black);line-height:1.65;}
+.pmoves{display:flex;flex-direction:column;}
+.pmove{padding:4px 0;border-bottom:1px solid var(--mid);}.pmove:last-child{border-bottom:none;}
+.pmove .mn{font-size:9.5px;font-weight:900;color:var(--gold-dk);}.pmove .mt{font-size:10.5px;font-weight:700;color:var(--black);}.pmove .ms{font-size:10px;color:var(--grey);font-style:italic;}
+.bub{background:var(--red);border-radius:5px;padding:12px 15px;position:relative;}
+.bub-l::before{content:'';position:absolute;left:-10px;top:18px;border:10px solid transparent;border-right-color:var(--red);border-left:0;}
+.bub-r::after{content:'';position:absolute;right:-10px;top:18px;border:10px solid transparent;border-left-color:var(--red);border-right:0;}
+.bub p{font-size:11px;color:var(--white);line-height:1.6;}.bub strong{font-weight:700;}
+.pc{padding:0 24px;flex:1;display:flex;flex-direction:column;}
+p.body{font-size:11.5px;color:var(--ch);line-height:1.65;margin-bottom:7px;}
+p.italic{font-size:11px;color:var(--grey);font-style:italic;line-height:1.6;margin-bottom:5px;}
+p.attrib{font-size:10px;color:var(--black);font-weight:700;margin-bottom:5px;}
+h2{font-size:12.5px;font-weight:900;color:var(--black);margin:12px 0 4px;text-transform:uppercase;letter-spacing:.04em;}
+ul.bul{list-style:none;padding:0;margin:4px 0 8px;display:flex;flex-direction:column;gap:3px;}
+ul.bul li{font-size:11.5px;color:var(--ch);padding-left:13px;position:relative;line-height:1.5;}
+ul.bul li::before{content:'';position:absolute;left:3px;top:6px;width:4px;height:4px;border-radius:50%;background:var(--black);}
+.ta{width:100%;border-collapse:collapse;margin:5px 0;}
+.ta td{font-size:11px;padding:6px 8px;border-bottom:1px solid var(--mid);line-height:1.45;vertical-align:top;color:var(--ch);}
+.ta td:first-child{font-weight:700;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--black);background:var(--light);width:22%;white-space:nowrap;}
+.ta tr:last-child td{border-bottom:none;}
+.tg{width:100%;border-collapse:collapse;margin:5px 0;font-size:11px;}
+.tg thead td{background:var(--black);color:var(--white);font-size:8px;font-weight:900;letter-spacing:.13em;text-transform:uppercase;padding:6px 8px;}
+.tg tbody tr{border-bottom:1px solid var(--mid);}.tg tbody tr:nth-child(even) td{background:var(--light);}
+.tg tbody td{padding:6px 8px;color:var(--ch);line-height:1.4;vertical-align:top;}
+.tg tbody td:first-child{font-weight:700;color:var(--black);font-size:9.5px;}
+.tt{width:100%;border-collapse:collapse;margin:4px 0;}
+.tt tr{border-bottom:1px solid var(--mid);}.tt tr:last-child{border-bottom:none;}
+.tt td:first-child{background:var(--black);color:var(--white);font-weight:900;font-size:9px;padding:6px 6px;text-align:center;width:26px;vertical-align:top;}
+.tt td:last-child{padding:5px 8px;}
+.tt .tq{font-size:11px;font-weight:700;color:var(--black);display:block;}
+.tt .ta2{font-size:10.5px;color:var(--grey);display:block;margin-top:2px;}
+.blist{display:flex;flex-direction:column;gap:3px;margin:6px 0;}
+.bitem{display:flex;border-radius:2px;overflow:hidden;font-size:11px;}
+.bitem .bn{width:160px;flex-shrink:0;padding:7px 10px;font-weight:700;line-height:1.3;color:var(--black);background:var(--light);}
+.bitem .bd{flex:1;padding:7px 10px;color:var(--ch);line-height:1.45;border-bottom:1px solid var(--mid);background:var(--white);}
+.bitem.hi .bn{background:var(--red);color:var(--white);}.bitem.hi .bd{background:#FFF2F2;color:var(--black);border-color:rgba(227,5,19,.1);}
+.callout{background:var(--light);border-left:3px solid var(--black);padding:10px 13px;margin:7px 0;border-radius:0 3px 3px 0;}
+.callout .cl{font-size:10px;font-weight:900;color:var(--black);letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px;}
+.callout p{font-size:11px;color:var(--ch);line-height:1.6;}
+.qbox{background:var(--black);padding:12px 14px;margin:7px 0;border-radius:2px;}
+.qbox p{font-size:11.5px;color:var(--white);line-height:1.65;font-style:italic;font-weight:300;}
+.qbox strong{color:var(--white);font-style:normal;font-weight:900;}
+.curric{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:8px 0;}
+.cpanel{background:var(--light);padding:12px;border-top:2px solid var(--black);}
+.cpanel-icon{font-size:20px;margin-bottom:5px;line-height:1;}
+.cpanel h3{font-size:11px;font-weight:900;color:var(--black);margin-bottom:4px;text-transform:uppercase;letter-spacing:.04em;}
+.cpanel p{font-size:10.5px;color:var(--ch);line-height:1.55;}
+.tech-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2px;margin:4px 0 8px;}
+.tech-item{background:var(--light);padding:7px 8px;font-size:10.5px;color:var(--black);font-weight:700;border-left:2px solid var(--mid);}
+.combo{background:var(--light);padding:10px 12px;margin-bottom:6px;border-left:3px solid var(--gold);}
+.combo-n{font-size:9px;font-weight:900;color:var(--gold-dk);letter-spacing:.14em;text-transform:uppercase;margin-bottom:3px;}
+.combo-t{font-size:11.5px;font-weight:700;color:var(--black);}
+.combo-d{font-size:10.5px;color:var(--ch);margin-top:3px;line-height:1.5;}
+.speech-q{background:var(--gold-lt);padding:10px 12px;margin-bottom:5px;border-radius:2px;border-left:3px solid var(--gold);}
+.speech-qn{font-size:9px;font-weight:900;color:var(--gold-dk);letter-spacing:.12em;text-transform:uppercase;margin-bottom:3px;}
+.speech-qt{font-size:11px;color:var(--ch);line-height:1.55;}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:3px;}
+.pillar{padding:14px 12px;}
+.pr{background:var(--red);}.pd{background:#2a2a29;}
+.pt{font-weight:900;font-size:13px;letter-spacing:.04em;margin-bottom:6px;}
+.pr .pt{color:var(--white);}.pd .pt{color:var(--red);}
+.pp{font-size:10.5px;line-height:1.62;font-style:italic;color:rgba(255,255,255,.78);}
+.df{background:#2d2d2b;}
+.pfoot{border-top:1px solid var(--mid);padding:5px 20px;display:flex;justify-content:space-between;align-items:center;background:var(--white);flex-shrink:0;}
+.pfoot span{font-size:9px;color:var(--grey);}.pfoot .pn{font-weight:700;color:var(--black);}
+.df .pfoot{background:rgba(0,0,0,.25);border-color:rgba(255,255,255,.07);}
+.df .pfoot span,.df .pfoot .pn{color:rgba(255,255,255,.22);}
+/* NEXT STEPS CARDS */
+.next-cards{display:flex;flex-direction:column;gap:8px;margin:10px 0;}
+.next-card{background:var(--light);padding:14px 16px;border-radius:2px;border-left:3px solid var(--gold);display:flex;gap:14px;align-items:flex-start;}
+.next-card-num{font-size:22px;font-weight:900;color:var(--gold);flex-shrink:0;line-height:1;}
+.next-card-body h3{font-size:12px;font-weight:900;color:var(--black);margin-bottom:4px;text-transform:uppercase;letter-spacing:.04em;}
+.next-card-body p{font-size:11px;color:var(--ch);line-height:1.58;}
+@media (max-width:900px){
+  body{padding:10px 4px 40px;background:#f0f0f0;}
+  .nav{padding:8px 14px;flex-wrap:wrap;gap:8px;}
+  .nm{font-size:9px;}.nn{display:none;}
+  .spreads{gap:20px;}
+  .sl{font-size:8px;margin-bottom:4px;}
+  .spread{width:100% !important;height:auto !important;flex-direction:column;}
+  .spread::after{display:none;}
+  .page{width:100% !important;height:auto !important;min-height:0;overflow:visible;}
+  .jt .a,.jt .b{font-size:20px;}
+  .pn{font-size:32px;}
+  .curric{grid-template-columns:1fr 1fr;}
+  .tech-grid{grid-template-columns:1fr 1fr;}
+  .mistakes{grid-template-columns:1fr;}
+  .pillars{grid-template-columns:1fr;}
+  .bub-l::before,.bub-r::after{display:none;}
+  p.body{font-size:10.5px;}
+  .gsec p{font-size:10px;}
+  .grades{flex-wrap:wrap;}
+  .grade{min-width:40%;}
+  .pfoot{padding:4px 12px;}
+  .pfoot span{font-size:8px;}
+}
+</style></head><body>
+<nav class="nav">
+  <div><span class="nl">London</span><span class="nt">TKD</span></div>
+  <div class="nd"></div><div class="nm">Advanced Classes Booklet — v36</div>
+  <div class="nd"></div><div class="nm">24 pages · 11 spreads + front/back covers</div>
+  <div class="nn">Character placeholders — images added at sign-off</div>
+</nav>
+<div class="spreads">
+<div class="sl">Front Cover — page 1</div>
+<div style="width:620px;height:877px;background:linear-gradient(160deg,#e2e2e0 0%,#c6c6c4 100%);box-shadow:0 8px 40px rgba(0,0,0,.3);display:flex;flex-direction:column;align-items:center;overflow:hidden;">
+  <div style="padding:140px 60px 0;width:100%;text-align:center;">
+    <div style="font-size:11px;font-weight:900;letter-spacing:.28em;color:rgba(0,0,0,.3);text-transform:uppercase;margin-bottom:8px;">LONDON</div>
+    <div style="font-size:90px;font-weight:900;color:#E30513;letter-spacing:-.01em;line-height:.88;margin-bottom:12px;">TKD</div>
+    <div style="width:40px;height:3px;background:#1C1C1B;margin:0 auto 16px;"></div>
+    <div style="font-size:18px;font-weight:900;color:#1C1C1B;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;">Advanced Classes</div>
+    <div style="font-size:11px;font-weight:700;color:rgba(0,0,0,.4);letter-spacing:.1em;text-transform:uppercase;">Red Belt → 1st Degree Black Belt</div>
+  </div>
+</div>
+
+<div class="sl">Spread 1 — Welcome & Recognition (pp.2–3)</div>
+<div class="spread">
+  <div class="page df" style="position:relative;">
+    <div style="padding:28px 26px 0;position:relative;z-index:2;">
+      <div style="font-size:26px;font-weight:900;color:#fff;line-height:1.1;margin-bottom:2px;">Welcome to your</div>
+      <div style="font-size:26px;font-weight:900;color:#fff;line-height:1.1;">Advanced Classes.</div>
+    </div>
+    <div style="flex:1;display:flex;align-items:center;justify-content:center;padding:0 20px;position:relative;">
+      <div style="width:220px;height:340px;background:#4a6fa520;border:2px dashed #4a6fa560;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#4a6fa5;letter-spacing:.06em;">ALEX</div><div style="font-size:8px;color:#4a6fa599;text-align:center;padding:0 4px;line-height:1.3;">Greeting</div></div>
+      <div style="position:absolute;top:0;right:14px;width:220px;">
+        <div class="bub bub-l"><p><strong>Congratulations.</strong> You earned your Red Belt — and with it, a place in Advanced Classes. Not everyone gets here. You showed up when it was hard, you pushed through when it would have been easier to stop, and now you are here. This is where the real work begins — and it is worth every second.</p></div>
+      </div>
+    </div>
+    <div class="pfoot df"><span class="pn">2</span><span>London TKD · Advanced Classes</span><span></span></div>
+  </div>
+  <div class="page">
+    <div class="jt"><span class="a">You earned</span><span class="b">your place here.</span></div>
+    <div class="rule"></div>
+    <div class="pc">
+      <p class="body">Reaching Advanced Classes is a genuine achievement — not everyone does. It requires consistency, commitment, and the discipline to keep showing up when it would have been easier to stop.</p>
+      <p class="body">From this point on the focus is clear: <strong>mastering Taekwondo at a higher level, in preparation for becoming a Black Belt.</strong> The curriculum is more demanding, the expectations are higher, and the standard you are held to is that of a Black Belt.</p>
+      <div style="height:8px"></div>
+      <div style="display:flex;gap:12px;align-items:flex-start;margin-bottom:14px;">
+        <div style="width:110px;height:150px;background:#5a8a6a20;border:2px dashed #5a8a6a60;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#5a8a6a;letter-spacing:.06em;">NATHAN</div><div style="font-size:8px;color:#5a8a6a99;text-align:center;padding:0 4px;line-height:1.3;">Greeting</div></div>
+        <div class="bub bub-l" style="flex:1;min-height:120px;"><p><strong>I'm Nathan.</strong> I got my Red Belt the same way you did — by showing up, working hard, and refusing to quit. When I walked into Advanced Classes for the first time I felt nervous. But I also felt ready. If you are holding this booklet, so are you.</p></div>
+      </div>
+      <div style="height:10px"></div>
+      <div style="display:flex;gap:12px;align-items:flex-start;margin-bottom:14px;">
+        <div class="bub bub-r" style="flex:1;"><p>Your first session will feel different — and that is a good thing. The warm-up is harder, the drills are faster, and the standard is higher. You will be pushed. But every instructor in that room has been exactly where you are right now. Show up, stay humble, work hard. We will do the rest together.</p></div>
+        <div style="width:110px;height:140px;background:#5a8a6a20;border:2px dashed #5a8a6a60;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#5a8a6a;letter-spacing:.06em;">NATHAN</div><div style="font-size:8px;color:#5a8a6a99;text-align:center;padding:0 4px;line-height:1.3;">MG Block R</div></div>
+      </div>
+      <div style="height:8px"></div>
+      <div style="font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#6F6F6E;margin-bottom:8px;">The Advanced Student Commitment</div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;">
+        <div style="background:#F4F4F3;border-left:3px solid #1C1C1B;padding:9px 12px;display:flex;gap:8px;align-items:center;flex:1;min-width:45%;">
+          <div style="font-size:20px;line-height:1;flex-shrink:0;">📅</div>
+          <div style="font-size:11px;font-weight:700;color:#1C1C1B;">I show up — even when it is difficult.</div>
+        </div>
+        <div style="background:#F4F4F3;border-left:3px solid #1C1C1B;padding:9px 12px;display:flex;gap:8px;align-items:center;flex:1;min-width:45%;">
+          <div style="font-size:20px;line-height:1;flex-shrink:0;">💪</div>
+          <div style="font-size:11px;font-weight:700;color:#1C1C1B;">I push through — every rep, every class.</div>
+        </div>
+        <div style="background:#F4F4F3;border-left:3px solid #1C1C1B;padding:9px 12px;display:flex;gap:8px;align-items:center;flex:1;min-width:45%;">
+          <div style="font-size:20px;line-height:1;flex-shrink:0;">📈</div>
+          <div style="font-size:11px;font-weight:700;color:#1C1C1B;">I improve — every session, without exception.</div>
+        </div>
+        <div style="background:#F4F4F3;border-left:3px solid #1C1C1B;padding:9px 12px;display:flex;gap:8px;align-items:center;flex:1;min-width:45%;">
+          <div style="font-size:20px;line-height:1;flex-shrink:0;">🎯</div>
+          <div style="font-size:11px;font-weight:700;color:#1C1C1B;">I own my progress — my attitude, my effort.</div>
+        </div>
+        <div style="background:#1C1C1B;border-left:3px solid #E30513;padding:9px 12px;display:flex;gap:8px;align-items:center;width:100%;">
+          <div style="font-size:20px;line-height:1;flex-shrink:0;">🥋</div>
+          <div style="font-size:12px;font-weight:900;color:#fff;">I earn my Black Belt.</div>
+        </div>
+      </div>
+    </div>
+    <div class="pfoot"><span class="pn">3</span><span>London TKD · Advanced Classes</span><span></span></div>
+  </div>
+</div>
+
+<div class="sl">Spread 2 — Curriculum Overview & Belt Progression (pp.4–5)</div>
+<div class="spread">
+  <div class="page">
+    <div class="jt"><span class="a">The Advanced</span><span class="b">Curriculum</span></div>
+    <div class="rule"></div>
+    <div class="pc">
+      <div style="display:flex;gap:12px;align-items:flex-start;margin-bottom:10px;">
+        <div style="width:130px;height:160px;background:#7a5a8a20;border:2px dashed #7a5a8a60;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#7a5a8a;letter-spacing:.06em;">CHARLOTTE</div><div style="font-size:8px;color:#7a5a8a99;text-align:center;padding:0 4px;line-height:1.3;">Greeting</div></div>
+        <div class="bub bub-l" style="flex:1;"><p>I'm Charlotte — 1st Degree Black Belt. I came through this exact programme. The Advanced curriculum is demanding, but every element of it exists to make you a better martial artist. Embrace all of it.</p></div>
+      </div>
+      <p class="body" style="margin-bottom:8px;">Advanced Classes cover six areas of development. Each builds on what you already know — but raises the bar significantly. Together they form everything you need to earn your Black Belt.</p>
+      <div class="curric">
+        <div class="cpanel"><div class="cpanel-icon" style="font-size:28px;">🥋</div><h3>Techniques</h3><p>Strikes, blocks, and kicks you already know — now executed to Black Belt standard. Precision, correct contact surface, and full retraction on every single rep. No shortcuts.</p></div>
+        <div class="cpanel"><div class="cpanel-icon" style="font-size:28px;">🔄</div><h3>Patterns</h3><p>Chon-Ji and Dan-Gun performed from memory. A demanding test of precision, direction, and mental discipline. The examiner counts every mistake.</p></div>
+        <div class="cpanel"><div class="cpanel-icon" style="font-size:28px;">🥊</div><h3>Sparring</h3><p>Light contact sparring introduced for the first time. Footwork, guard, combinations, and counters — applied against a live partner in real time.</p></div>
+        <div class="cpanel"><div class="cpanel-icon" style="font-size:28px;">💥</div><h3>Breaking</h3><p>A real wooden board. One technique, one attempt. The most tangible test of technique and commitment you will face before your grading.</p></div>
+        <div class="cpanel"><div class="cpanel-icon" style="font-size:28px;">💪</div><h3>Fitness</h3><p>Five exercises, specific targets, full range of motion required throughout. Physical capability must match the full demands of the Black Belt Grading.</p></div>
+        <div class="cpanel"><div class="cpanel-icon" style="font-size:28px;">🏆</div><h3>Leadership</h3><p>At Advanced level you are a role model whether you choose to be or not. Character, maturity, and conduct are assessed — not just what you do on the floor.</p></div>
+      </div>
+    </div>
+    <div class="pfoot"><span class="pn">4</span><span>London TKD · Advanced Classes</span><span></span></div>
+  </div>
+  <div class="page">
+    <div class="jt"><span class="a">Your Path to</span><span class="b">Black Belt</span></div>
+    <div class="rule"></div>
+    <div class="pc">
+      <div style="display:flex;gap:12px;align-items:flex-start;margin-bottom:12px;">
+        <div style="width:100px;height:130px;background:#4a6fa520;border:2px dashed #4a6fa560;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#4a6fa5;letter-spacing:.06em;">ALEX</div><div style="font-size:8px;color:#4a6fa599;text-align:center;padding:0 4px;line-height:1.3;">Greeting</div></div>
+        <div class="bub bub-l" style="flex:1;"><p>Four belts stand between you and 1st Degree Black Belt. Each one earned through a term of consistent training and a grading. There are no shortcuts — and that is exactly what makes it worth it. Your instructor will tell you when you are ready. Trust that process.</p></div>
+      </div>
+      <div class="blist">
+        <div class="bitem hi">
+          <div class="bn">Red Belt<br><span style="font-size:9px;opacity:.8;">← You are here</span></div>
+          <div class="bd" style="display:flex;align-items:center;gap:10px;">
+            <div style="flex:1;">The foundation is built. Advanced Classes begin. Welcome.</div>
+            <div class="bub bub-r" style="font-size:10px;max-width:180px;margin:0;"><p>That arrow is pointing at me too. We start together.</p></div>
+            <div style="width:44px;height:60px;background:#5a8a6a20;border:2px dashed #5a8a6a60;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#5a8a6a;letter-spacing:.06em;">NATHAN</div><div style="font-size:8px;color:#5a8a6a99;text-align:center;padding:0 4px;line-height:1.3;">MG Block R</div></div>
+          </div>
+        </div>
+        <div class="bitem"><div class="bn">Red Belt Black Tag</div><div class="bd">Technique developing to Advanced standard. Patterns, sparring, and fitness all progressing.</div></div>
+        <div class="bitem"><div class="bn">Red Belt Black Stripe</div><div class="bd">Skills approaching grading standard. The Black Belt Grading is in sight.</div></div>
+        <div class="bitem"><div class="bn">Red Belt Double Black Stripe</div><div class="bd">Advanced curriculum complete. The Black Belt Grading is your next and final step.</div></div>
+        <div class="bitem hi"><div class="bn">1st Degree Black Belt</div><div class="bd">A life-changing achievement — and the beginning of a new chapter.</div></div>
+      </div>
+      <div style="height:6px"></div>
+      <h2>Current Standard vs Black Belt Standard</h2>
+      <p class="body" style="margin-bottom:8px;">This is what changes as you move through Advanced Classes. The techniques are the same — what shifts is the level of ownership and consistency expected.</p>
+      <table style="width:100%;border-collapse:collapse;font-size:10.5px;">
+        <thead>
+          <tr>
+            <td style="background:#1C1C1B;color:#fff;font-size:8px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;padding:7px 10px;width:28%;">Area</td>
+            <td style="background:#1C1C1B;color:#fff;font-size:8px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;padding:7px 10px;width:36%;">Current standard</td>
+            <td style="background:#C9A227;color:#1C1C1B;font-size:8px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;padding:7px 10px;width:36%;">Black Belt standard</td>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid #E8E8E6;">
+            <td style="padding:7px 10px;font-weight:700;color:#1C1C1B;background:#F4F4F3;">Technique</td>
+            <td style="padding:7px 10px;color:#3A3A3A;">Correct most of the time</td>
+            <td style="padding:7px 10px;color:#3A3A3A;background:#FDF8EC;">Correct every time, under pressure</td>
+          </tr>
+          <tr style="border-bottom:1px solid #E8E8E6;">
+            <td style="padding:7px 10px;font-weight:700;color:#1C1C1B;background:#F4F4F3;">Patterns</td>
+            <td style="padding:7px 10px;color:#3A3A3A;">Performed with prompting</td>
+            <td style="padding:7px 10px;color:#3A3A3A;background:#FDF8EC;">Performed from memory, no errors</td>
+          </tr>
+          <tr style="border-bottom:1px solid #E8E8E6;">
+            <td style="padding:7px 10px;font-weight:700;color:#1C1C1B;background:#F4F4F3;">Sparring</td>
+            <td style="padding:7px 10px;color:#3A3A3A;">Reactive, instinctive</td>
+            <td style="padding:7px 10px;color:#3A3A3A;background:#FDF8EC;">Deliberate, controlled, composed</td>
+          </tr>
+          <tr style="border-bottom:1px solid #E8E8E6;">
+            <td style="padding:7px 10px;font-weight:700;color:#1C1C1B;background:#F4F4F3;">Fitness</td>
+            <td style="padding:7px 10px;color:#3A3A3A;">Completing reps</td>
+            <td style="padding:7px 10px;color:#3A3A3A;background:#FDF8EC;">Full range of motion, every rep</td>
+          </tr>
+          <tr>
+            <td style="padding:7px 10px;font-weight:700;color:#1C1C1B;background:#F4F4F3;">Leadership</td>
+            <td style="padding:7px 10px;color:#3A3A3A;">Participating in class</td>
+            <td style="padding:7px 10px;color:#3A3A3A;background:#FDF8EC;">Setting the standard for others</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="pfoot"><span></span><span>London TKD · Advanced Classes</span><span class="pn">5</span></div>
+  </div>
+</div>
+
+<div class="sl">Spread 3 — Techniques & Patterns Introduction (pp.6–7)</div>
+<div class="spread">
+  <div class="page">
+    <div class="jt"><span class="a">The same techniques.</span><span class="b">A higher standard.</span></div>
+    <div class="rule"></div>
+    <div class="pc">
+      <div style="display:flex;gap:14px;align-items:flex-start;margin-bottom:14px;">
+        <div style="width:150px;height:260px;background:#7a5a8a20;border:2px dashed #7a5a8a60;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#7a5a8a;letter-spacing:.06em;">CHARLOTTE</div><div style="font-size:8px;color:#7a5a8a99;text-align:center;padding:0 4px;line-height:1.3;">WS Punch L</div></div>
+        <div style="flex:1;">
+          <p class="body">You already know every technique in the Advanced curriculum. What changes is the standard you are held to. At Advanced level, technique must be executed with the precision, power, and control of a Black Belt. Not learned — owned.</p>
+          <p class="body">Every rep counts. Your instructor is not assessing whether you can do the technique. They are assessing whether you can do it correctly, every time, under pressure.</p>
+        </div>
+      </div>
+      <div style="display:flex;gap:6px;flex:1;">
+        <div style="flex:1;display:flex;flex-direction:column;background:#F4F4F3;padding:14px 14px;border-top:3px solid #1C1C1B;">
+          <div style="font-size:12px;font-weight:900;color:#1C1C1B;text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px;border-bottom:1px solid #E8E8E6;padding-bottom:8px;">Striking</div>
+          <div style="display:flex;flex-direction:column;gap:4px;margin-bottom:12px;flex:1;">
+            <div style="background:#fff;padding:7px 10px;font-size:11px;font-weight:700;color:#1C1C1B;">Walking Stance Punch</div>
+            <div style="background:#fff;padding:7px 10px;font-size:11px;font-weight:700;color:#1C1C1B;">Flat Fingertip Thrust</div>
+            <div style="background:#fff;padding:7px 10px;font-size:11px;font-weight:700;color:#1C1C1B;">Knife Hand Strike</div>
+            <div style="background:#fff;padding:7px 10px;font-size:11px;font-weight:700;color:#1C1C1B;">Palm Strike</div>
+          </div>
+          <p style="font-size:10px;color:#6F6F6E;line-height:1.55;margin-top:auto;">Correct contact surface, clean chamber, full retraction. The pull-back hand generates the power — both hands move simultaneously.</p>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;background:#F4F4F3;padding:14px 14px;border-top:3px solid #1C1C1B;">
+          <div style="font-size:12px;font-weight:900;color:#1C1C1B;text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px;border-bottom:1px solid #E8E8E6;padding-bottom:8px;">Blocking</div>
+          <div style="display:flex;flex-direction:column;gap:4px;margin-bottom:12px;flex:1;">
+            <div style="background:#fff;padding:7px 10px;font-size:11px;font-weight:700;color:#1C1C1B;">Low Block</div>
+            <div style="background:#fff;padding:7px 10px;font-size:11px;font-weight:700;color:#1C1C1B;">Middle Block</div>
+            <div style="background:#fff;padding:7px 10px;font-size:11px;font-weight:700;color:#1C1C1B;">High Block</div>
+            <div style="background:#fff;padding:7px 10px;font-size:11px;font-weight:700;color:#1C1C1B;">Guarding Block</div>
+            <div style="background:#fff;padding:7px 10px;font-size:11px;font-weight:700;color:#1C1C1B;">Wedging Block</div>
+          </div>
+          <p style="font-size:10px;color:#6F6F6E;line-height:1.55;margin-top:auto;">Block with your whole body, not just your arm. A strong block comes from the shoulder rotating through and the chamber hand pulling back simultaneously.</p>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;background:#F4F4F3;padding:14px 14px;border-top:3px solid #1C1C1B;">
+          <div style="font-size:12px;font-weight:900;color:#1C1C1B;text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px;border-bottom:1px solid #E8E8E6;padding-bottom:8px;">Kicking</div>
+          <div style="display:flex;flex-direction:column;gap:4px;margin-bottom:12px;flex:1;">
+            <div style="background:#fff;padding:7px 10px;font-size:11px;font-weight:700;color:#1C1C1B;">Front Snap Kick</div>
+            <div style="background:#fff;padding:7px 10px;font-size:11px;font-weight:700;color:#1C1C1B;">Turning Kick</div>
+            <div style="background:#fff;padding:7px 10px;font-size:11px;font-weight:700;color:#1C1C1B;">Side Kick</div>
+            <div style="background:#fff;padding:7px 10px;font-size:11px;font-weight:700;color:#1C1C1B;">Back Kick</div>
+          </div>
+          <p style="font-size:10px;color:#6F6F6E;line-height:1.55;margin-top:auto;">Power comes from the hip, not the leg. Full retraction on every rep. A clean kick at 70% is worth more than a sloppy one at 100%.</p>
+        </div>
+      </div>
+      <div style="height:5px"></div>
+      <div style="display:flex;gap:4px;margin-bottom:12px;">
+        <div style="flex:1;background:#1C1C1B;padding:10px 12px;">
+          <div style="font-size:10px;font-weight:900;color:#fff;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px;">Contact surface first</div>
+          <p style="font-size:10px;color:rgba(255,255,255,.65);line-height:1.5;">The most common striking mistake is using the wrong contact surface. Know your tool before you throw the technique — every time.</p>
+        </div>
+        <div style="flex:1;background:#1C1C1B;padding:10px 12px;">
+          <div style="font-size:10px;font-weight:900;color:#fff;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px;">Block with your whole body</div>
+          <p style="font-size:10px;color:rgba(255,255,255,.65);line-height:1.5;">Students who block with their arm alone generate half the power of students who drive the block from the shoulder. Rotate first, commit fully.</p>
+        </div>
+        <div style="flex:1;background:#1C1C1B;padding:10px 12px;">
+          <div style="font-size:10px;font-weight:900;color:#fff;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px;">Hip before leg</div>
+          <p style="font-size:10px;color:rgba(255,255,255,.65);line-height:1.5;">Students who kick with their leg generate half the power of students who kick with their hip. Rotate first, extend second — every kick, every rep.</p>
+        </div>
+      </div>
+    </div>
+    <div class="pfoot"><span class="pn">6</span><span>London TKD · Advanced Classes</span><span></span></div>
+  </div>
+  <div class="page">
+    <div class="jt"><span class="a">Advanced</span><span class="b">Patterns</span></div>
+    <div class="rule"></div>
+    <div class="pc" style="padding-bottom:12px;">
+      <div style="display:flex;gap:14px;align-items:flex-start;margin-bottom:12px;">
+        <div style="width:150px;height:260px;background:#7a5a8a20;border:2px dashed #7a5a8a60;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#7a5a8a;letter-spacing:.06em;">CHARLOTTE</div><div style="font-size:8px;color:#7a5a8a99;text-align:center;padding:0 4px;line-height:1.3;">WS Punch L</div></div>
+        <div style="flex:1;">
+          <div class="bub bub-l" style="margin:0 0 8px 0;"><p>Patterns are where technique, memory, and mental discipline converge. When I first learned Chon-Ji I thought it was a sequence of movements. It took time to understand that it is a demonstration of everything you know.</p></div>
+          <p class="attrib">— Charlotte, 1st Degree Black Belt</p>
+          <p class="body" style="margin-top:8px;">Patterns are sequences of techniques performed against imaginary opponents. Every movement has a purpose. As you perform a pattern you demonstrate not just technical ability, but your understanding of Taekwondo as a martial art.</p>
+        </div>
+      </div>
+      <p class="body">The more precisely you practise, the sharper your pattern becomes. Patterns reward the student who is patient and deliberate — rushing leads to mistakes, and mistakes are counted at your grading.</p>
+      <div style="height:6px"></div>
+      <div class="callout"><div class="cl">Your Two Advanced Patterns</div><p>In Advanced Classes you will learn and master <strong>Chon-Ji</strong> (19 movements) and <strong>Dan-Gun</strong> (21 movements). Both performed from memory at your grading. Full step-by-step references appear in the grading section of this booklet — pages 16–19.</p></div>
+      <div style="height:8px"></div>
+      <div style="display:flex;gap:0;flex:1;">
+        <div style="flex:1;padding:12px 14px;background:#F4F4F3;border-top:3px solid #1C1C1B;margin-right:4px;">
+          <div style="font-size:20px;font-weight:900;color:#1C1C1B;margin-bottom:3px;">Chon-Ji</div>
+          <div style="font-size:10px;font-weight:700;color:#6F6F6E;margin-bottom:5px;">19 movements · Walking Stance throughout</div>
+          <div style="font-size:10.5px;color:#3A3A3A;line-height:1.55;margin-bottom:8px;">Low blocks, middle blocks, and middle punches in a cross-shaped floor pattern. Your first Advanced pattern — precise and disciplined.</div>
+          <div style="margin-top:10px;font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.08em;color:#1C1C1B;margin-bottom:4px;">New technique introduced</div>
+          <div style="display:flex;flex-direction:column;gap:2px;">
+            <div style="font-size:10px;color:#3A3A3A;padding-left:10px;position:relative;"><span style="position:absolute;left:0;color:#E30513;">·</span>Middle Inner Forearm Block</div>
+          </div>
+        </div>
+        <div style="flex:1;padding:12px 14px;background:#F4F4F3;border-top:3px solid #1C1C1B;">
+          <div style="font-size:20px;font-weight:900;color:#1C1C1B;margin-bottom:3px;">Dan-Gun</div>
+          <div style="font-size:10px;font-weight:700;color:#6F6F6E;margin-bottom:5px;">21 movements · Walking Stance + L-Stance</div>
+          <div style="font-size:10.5px;color:#3A3A3A;line-height:1.55;margin-bottom:8px;">High punches throughout, with knife-hand and rising blocks. More demanding than Chon-Ji — a test of memory and precision under pressure.</div>
+          <div style="margin-top:10px;font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.08em;color:#1C1C1B;margin-bottom:4px;">New techniques introduced</div>
+          <div style="display:flex;flex-direction:column;gap:2px;">
+            <div style="font-size:10px;color:#3A3A3A;padding-left:10px;position:relative;"><span style="position:absolute;left:0;color:#E30513;">·</span>Knife-Hand Guarding Block</div>
+            <div style="font-size:10px;color:#3A3A3A;padding-left:10px;position:relative;"><span style="position:absolute;left:0;color:#E30513;">·</span>Twin Outer Forearm Block</div>
+            <div style="font-size:10px;color:#3A3A3A;padding-left:10px;position:relative;"><span style="position:absolute;left:0;color:#E30513;">·</span>High Punch</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="pfoot"><span></span><span>London TKD · Advanced Classes</span><span class="pn">7</span></div>
+  </div>
+</div>
+
+<div class="sl">Spread 4 — Sparring & Breaking (pp.8–9)</div>
+<div class="spread">
+  <div class="page">
+    <div class="jt"><span class="a">Advanced</span><span class="b">Sparring</span></div>
+    <div class="rule"></div>
+    <div class="pc">
+      <div style="display:flex;gap:14px;align-items:flex-start;margin-bottom:12px;">
+        <div style="width:120px;height:240px;background:#5a8a6a20;border:2px dashed #5a8a6a60;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#5a8a6a;letter-spacing:.06em;">NATHAN</div><div style="font-size:8px;color:#5a8a6a99;text-align:center;padding:0 4px;line-height:1.3;">MG Block L</div></div>
+        <div style="flex:1;">
+          <div class="bub bub-l" style="margin:0 0 8px 0;"><p>Patterns build precision in isolation. Sparring is where you find out if that precision holds when someone is actually coming at you. It is the most exciting — and the most honest — part of training. Stay calm. That is the whole game.</p></div>
+          <p class="attrib">— Nathan, Red Belt</p>
+        </div>
+      </div>
+      <p class="body">Advanced Classes introduce light contact sparring — a controlled environment to apply your techniques against a live partner for the first time. You will build progressively, developing the awareness and composure that define a skilled martial artist.</p>
+      <h2>What You'll Develop</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-bottom:8px;">
+        <div style="background:#F4F4F3;padding:7px 9px;border-left:3px solid #E30513;display:flex;gap:8px;align-items:flex-start;">
+          <div style="font-size:16px;line-height:1;flex-shrink:0;">🦶</div>
+          <div><div style="font-size:9.5px;font-weight:900;color:#1C1C1B;margin-bottom:1px;">Footwork</div><div style="font-size:9px;color:#6F6F6E;line-height:1.4;">Lateral movement, diagonal exits, controlling distance</div></div>
+        </div>
+        <div style="background:#F4F4F3;padding:7px 9px;border-left:3px solid #E30513;display:flex;gap:8px;align-items:flex-start;">
+          <div style="font-size:16px;line-height:1;flex-shrink:0;">🛡️</div>
+          <div><div style="font-size:9.5px;font-weight:900;color:#1C1C1B;margin-bottom:1px;">Guard &amp; Defence</div><div style="font-size:9px;color:#6F6F6E;line-height:1.4;">Staying protected while reading your opponent</div></div>
+        </div>
+        <div style="background:#F4F4F3;padding:7px 9px;border-left:3px solid #E30513;display:flex;gap:8px;align-items:flex-start;">
+          <div style="font-size:16px;line-height:1;flex-shrink:0;">👊</div>
+          <div><div style="font-size:9.5px;font-weight:900;color:#1C1C1B;margin-bottom:1px;">Hand Combinations</div><div style="font-size:9px;color:#6F6F6E;line-height:1.4;">Jab and Cross to set up kicks</div></div>
+        </div>
+        <div style="background:#F4F4F3;padding:7px 9px;border-left:3px solid #E30513;display:flex;gap:8px;align-items:flex-start;">
+          <div style="font-size:16px;line-height:1;flex-shrink:0;">🦵</div>
+          <div><div style="font-size:9.5px;font-weight:900;color:#1C1C1B;margin-bottom:1px;">Kicking in Sparring</div><div style="font-size:9px;color:#6F6F6E;line-height:1.4;">Right kick at the right range and moment</div></div>
+        </div>
+        <div style="background:#F4F4F3;padding:7px 9px;border-left:3px solid #E30513;display:flex;gap:8px;align-items:flex-start;">
+          <div style="font-size:16px;line-height:1;flex-shrink:0;">⚡</div>
+          <div><div style="font-size:9.5px;font-weight:900;color:#1C1C1B;margin-bottom:1px;">Counter Attacking</div><div style="font-size:9px;color:#6F6F6E;line-height:1.4;">Responding before an attack lands</div></div>
+        </div>
+        <div style="background:#F4F4F3;padding:7px 9px;border-left:3px solid #E30513;display:flex;gap:8px;align-items:flex-start;">
+          <div style="font-size:16px;line-height:1;flex-shrink:0;">🔄</div>
+          <div><div style="font-size:9.5px;font-weight:900;color:#1C1C1B;margin-bottom:1px;">Kick Defence</div><div style="font-size:9px;color:#6F6F6E;line-height:1.4;">Checking kicks and countering off the block</div></div>
+        </div>
+      </div>
+      <h2>At Your Grading</h2>
+      <p class="body">One round of one minute — light touch. You are assessed on your understanding of combat: technique choice, blocking, dodging, counter-attacking, and management of distance and timing.</p>
+      <table class="ta" style="margin-top:4px;">
+        <tr><td>STANCE</td><td>Balanced and grounded throughout. Your base determines everything — a poor stance makes every technique weaker.</td></tr>
+        <tr><td>GUARD</td><td>Hands remain up at all times, even while attacking. An open guard will be exploited.</td></tr>
+        <tr><td>RANGE</td><td>Distance chosen deliberately — not reactively. You should always know why you are at the range you are at.</td></tr>
+        <tr><td>TIMING</td><td>Reading your partner's movement before committing. A well-timed counter is worth more than any single attack.</td></tr>
+      </table>
+    </div>
+    <div class="pfoot"><span class="pn">8</span><span>London TKD · Advanced Classes</span><span></span></div>
+  </div>
+  <div class="page">
+    <div class="jt"><span class="a">Board</span><span class="b">Breaking</span></div>
+    <div class="rule"></div>
+    <div class="pc">
+      <div style="display:flex;gap:14px;align-items:flex-start;margin-bottom:12px;">
+        <div style="width:120px;height:220px;background:#7a5a8a20;border:2px dashed #7a5a8a60;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#7a5a8a;letter-spacing:.06em;">CHARLOTTE</div><div style="font-size:8px;color:#7a5a8a99;text-align:center;padding:0 4px;line-height:1.3;">Side Kick L</div></div>
+        <div style="flex:1;">
+          <p class="italic">"Breaking a wooden board is the moment technique becomes real. There is no partial credit — either the board breaks or it does not. That is why we train the way we do."</p>
+          <p class="attrib">— Charlotte, 1st Degree Black Belt</p>
+          <p class="body" style="margin-top:6px;">Advanced students progress to breaking a real wooden board at their Black Belt Grading. This is the culmination of everything — technique, fitness, focus, and commitment applied in a single moment.</p>
+        </div>
+      </div>
+      <p class="body"><strong>Every London TKD Black Belt has broken a wooden board.</strong></p>
+      <div style="height:6px"></div>
+      <h2>The Breaking Techniques — 1st Degree</h2>
+      <div style="display:flex;gap:8px;margin-bottom:12px;">
+        <div style="flex:1;background:#F4F4F3;padding:14px;border-top:2px solid #C9A227;min-height:120px;">
+          <div style="font-size:13px;font-weight:900;color:#1C1C1B;margin-bottom:6px;">Side Kick</div>
+          <div style="font-size:10px;font-weight:700;color:#6F6F6E;text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px;">Heel / blade of foot</div>
+          <p style="font-size:11px;color:#3A3A3A;line-height:1.58;">Chamber high, pivot the standing foot fully before extending. Drive heel-first through the board. Toes must point away. The power comes from the hip rotating through, not the leg pushing.</p>
+        </div>
+        <div style="flex:1;background:#F4F4F3;padding:14px;border-top:2px solid #C9A227;min-height:120px;">
+          <div style="font-size:13px;font-weight:900;color:#1C1C1B;margin-bottom:6px;">Elbow Strike</div>
+          <div style="font-size:10px;font-weight:700;color:#6F6F6E;text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px;">Point of the elbow</div>
+          <p style="font-size:11px;color:#3A3A3A;line-height:1.58;">Chamber the fist to the opposite shoulder, drive the elbow horizontally through the board. Close-range technique — distance is critical. Body rotation drives the strike, not the arm alone.</p>
+        </div>
+      </div>
+      <h2>The Break — What the Examiner is Looking For</h2>
+      <ul class="bul">
+        <li><strong>Accurate measurement</strong> — demonstrate your distance before attempting. This is assessed before the break itself</li>
+        <li><strong>Correct attacking tool</strong> — identify and show the correct contact surface clearly</li>
+        <li><strong>Commitment</strong> — hesitation results in a failed break. Full follow-through is required</li>
+        <li><strong>Control</strong> — the set-up must be composed. Rushing the preparation is a mistake</li>
+      </ul>
+      <div style="height:8px"></div>
+      <div class="callout"><div class="cl">Preparation</div><p>In the weeks before your grading you will practise breaking on plastic boards and foam pads. When the time comes for the wooden board, the technique is the same. Trust your training.</p></div>
+    </div>
+    <div class="pfoot"><span></span><span>London TKD · Advanced Classes</span><span class="pn">9</span></div>
+  </div>
+</div>
+
+<div class="sl">Spread 5 — Leadership & Character + Grading Section Divider (pp.10–11)</div>
+<div class="spread">
+  <div class="page">
+    <div class="jt"><span class="a">Leadership &amp;</span><span class="b">Character</span></div>
+    <div class="rule"></div>
+    <div class="pc" style="padding-bottom:8px;">
+      <p class="body">Technical excellence is half the picture. What separates a Black Belt from an Advanced student is how they carry themselves when no one is watching — in how they train, how they respond to challenge, and how they treat others.</p>
+      <h2>What We Expect from Advanced Students</h2>
+      <ul class="bul" style="line-height:1.8;">
+        <li><strong>Lead by example</strong> — your attitude and effort set the standard for everyone around you</li>
+        <li><strong>Speak with confidence</strong> — contribute to class discussions, ask questions, share your perspective</li>
+        <li><strong>Support your classmates</strong> — encourage others, share knowledge, compete with integrity</li>
+        <li><strong>Take ownership</strong> — of your progress, your preparation, and your performance in class</li>
+        <li><strong>Show maturity</strong> — in how you receive feedback, handle difficulty, and respond to setbacks</li>
+      </ul>
+      <div style="height:6px"></div>
+      <h2>Charlotte's Journey — Red Belt to Black Belt</h2>
+      <div style="display:flex;gap:14px;margin-top:8px;flex:1;align-items:stretch;">
+        <div style="width:calc(50% - 7px);flex-shrink:0;background:#7a5a8a20;border:2px dashed #7a5a8a60;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;">
+          <div style="font-size:9px;font-weight:900;color:#7a5a8a;letter-spacing:.06em;">CHARLOTTE</div>
+          <div style="font-size:8px;color:#7a5a8a99;text-align:center;padding:0 4px;line-height:1.3;">Attention</div>
+        </div>
+        <div style="width:calc(50% - 7px);flex-shrink:0;background:#F4F4F3;padding:16px;border-left:3px solid #1C1C1B;display:flex;flex-direction:column;justify-content:space-between;box-sizing:border-box;">
+          <p style="font-size:11px;color:#3A3A3A;line-height:1.7;font-style:italic;margin-bottom:10px;">"When I started Advanced Classes I thought I was ready. I had my Red Belt, I knew the techniques, I felt confident. The first few sessions taught me something important — knowing a technique and owning it are completely different things."</p>
+          <p style="font-size:11px;color:#3A3A3A;line-height:1.7;font-style:italic;margin-bottom:10px;">"The moment everything changed was when I stopped thinking about what I was doing and started just doing it. That took most of the year. But when it clicked — in sparring, in patterns, in breaking — it was the most satisfying feeling I have had in Taekwondo."</p>
+          <p style="font-size:11px;color:#3A3A3A;line-height:1.7;font-style:italic;margin-bottom:10px;">"The grading itself was hard. Really hard. But I had done the work. When I walked out with my Black Belt I understood why it takes this long and why it has to be this difficult. If it were easy, it wouldn't mean anything."</p>
+          <p style="font-size:10px;font-weight:700;color:#1C1C1B;margin:0;">— Charlotte, 1st Degree Black Belt · London TKD</p>
+        </div>
+      </div>
+    </div>
+    <div class="pfoot"><span class="pn">10</span><span>London TKD · Advanced Classes</span><span></span></div>
+  </div>
+  <div class="page" style="background:#1C1C1B;">
+    <div style="flex:1;display:flex;flex-direction:column;padding:48px 40px;justify-content:center;">
+      <div style="font-size:10px;font-weight:700;letter-spacing:.24em;color:rgba(255,255,255,.3);text-transform:uppercase;margin-bottom:16px;">Coming up</div>
+      <div style="font-size:42px;font-weight:900;color:#fff;line-height:.95;margin-bottom:6px;">The Black Belt</div>
+      <div style="font-size:42px;font-weight:900;color:#C9A227;line-height:.95;margin-bottom:24px;">Grading</div>
+      <div style="width:32px;height:3px;background:#C9A227;margin-bottom:24px;"></div>
+      <p style="font-size:13px;color:rgba(255,255,255,.65);line-height:1.7;margin-bottom:20px;">The following pages contain everything you need to know about your Black Belt Grading — the structure, what is assessed in each section, the theory questions, and the full pattern step references for Chon-Ji and Dan-Gun.</p>
+      <p style="font-size:13px;color:rgba(255,255,255,.65);line-height:1.7;margin-bottom:0;">Study these pages. Come back to them. They are your preparation guide for the most important assessment of your Taekwondo journey so far.</p>
+      <div style="border-top:1px solid rgba(255,255,255,.12);padding-top:20px;margin-top:auto;">
+        <div style="font-size:10px;font-weight:700;letter-spacing:.14em;color:#C9A227;text-transform:uppercase;margin-bottom:12px;">Four sections</div>
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <div style="display:flex;align-items:center;gap:10px;"><div style="width:24px;height:24px;background:#C9A227;border-radius:2px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:11px;color:#1C1C1B;flex-shrink:0;">1</div><div><span style="font-size:12px;font-weight:700;color:#fff;">Knowledge</span><span style="font-size:11px;color:rgba(255,255,255,.4);"> — Presentation, Theory, Public Speaking, Meditation</span></div></div>
+          <div style="display:flex;align-items:center;gap:10px;"><div style="width:24px;height:24px;background:rgba(201,162,39,.25);border-radius:2px;border:1px solid #C9A227;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:11px;color:#C9A227;flex-shrink:0;">2</div><div><span style="font-size:12px;font-weight:700;color:#fff;">Technical</span><span style="font-size:11px;color:rgba(255,255,255,.4);"> — Techniques, Patterns, Combinations</span></div></div>
+          <div style="display:flex;align-items:center;gap:10px;"><div style="width:24px;height:24px;background:rgba(201,162,39,.25);border-radius:2px;border:1px solid #C9A227;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:11px;color:#C9A227;flex-shrink:0;">3</div><div><span style="font-size:12px;font-weight:700;color:#fff;">Physical</span><span style="font-size:11px;color:rgba(255,255,255,.4);"> — Sparring, Fitness</span></div></div>
+          <div style="display:flex;align-items:center;gap:10px;"><div style="width:24px;height:24px;background:rgba(201,162,39,.25);border-radius:2px;border:1px solid #C9A227;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:11px;color:#C9A227;flex-shrink:0;">4</div><div><span style="font-size:12px;font-weight:700;color:#fff;">Power</span><span style="font-size:11px;color:rgba(255,255,255,.4);"> — Breaking</span></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="pfoot df"><span></span><span>London TKD · Advanced Classes</span><span class="pn" style="color:rgba(255,255,255,.22);">11</span></div>
+  </div>
+</div>
+
+<div class="sl">Spread 6 — Grading Overview & Section 1: Knowledge (pp.12–13)</div>
+<div class="spread">
+  <div class="page">
+    <div class="jt"><span class="a">The Black Belt</span><span class="b">Grading</span></div>
+    <div class="rule-gold"></div>
+    <div class="pc">
+      <div style="display:flex;gap:14px;align-items:flex-start;margin-bottom:10px;">
+        <div style="width:120px;height:220px;background:#4a6fa520;border:2px dashed #4a6fa560;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#4a6fa5;letter-spacing:.06em;">ALEX</div><div style="font-size:8px;color:#4a6fa599;text-align:center;padding:0 4px;line-height:1.3;">Attention</div></div>
+        <div style="flex:1;">
+          <div class="bub bub-l" style="margin-bottom:8px;"><p>You have put in the work. Now it is time to show it. This section covers everything you need to know about your Black Belt Grading — study it, come back to it, and use it to prepare. The students who know this section inside out are the students who perform best on the day.</p></div>
+          <p class="attrib">— Alex, 4th Degree Black Belt</p>
+        </div>
+      </div>
+      <h2>Grading Criteria — Mistakes</h2>
+      <div class="mistakes">
+        <div class="mbox minor"><h4>Minor Mistake</h4><p>A mistake corrected after being highlighted by the examiner. Each student is allowed <strong>3 separate minor mistakes</strong> across the entire grading before it becomes a major.</p></div>
+        <div class="mbox major"><h4>Major Mistake</h4><p>Continuing the same mistake after it has already been highlighted. A major mistake means you will be asked to <strong>stop your grading immediately.</strong></p></div>
+      </div>
+      <h2>What the Grading Assesses</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:6px;">
+        <div style="background:#F4F4F3;padding:10px 12px;border-left:3px solid #C9A227;display:flex;gap:10px;align-items:flex-start;">
+          <div style="font-size:20px;line-height:1;flex-shrink:0;">👔</div>
+          <div><div style="font-size:10px;font-weight:900;color:#1C1C1B;margin-bottom:2px;">Presentation</div><div style="font-size:9.5px;color:#6F6F6E;line-height:1.4;">Clean uniform and belt checked before entry</div></div>
+        </div>
+        <div style="background:#F4F4F3;padding:10px 12px;border-left:3px solid #C9A227;display:flex;gap:10px;align-items:flex-start;">
+          <div style="font-size:20px;line-height:1;flex-shrink:0;">🧠</div>
+          <div><div style="font-size:10px;font-weight:900;color:#1C1C1B;margin-bottom:2px;">Knowledge</div><div style="font-size:9.5px;color:#6F6F6E;line-height:1.4;">Theory test and reflective questions</div></div>
+        </div>
+        <div style="background:#F4F4F3;padding:10px 12px;border-left:3px solid #C9A227;display:flex;gap:10px;align-items:flex-start;">
+          <div style="font-size:20px;line-height:1;flex-shrink:0;">🧘</div>
+          <div><div style="font-size:10px;font-weight:900;color:#1C1C1B;margin-bottom:2px;">Self-Control</div><div style="font-size:9.5px;color:#6F6F6E;line-height:1.4;">Demonstrated through the meditation section</div></div>
+        </div>
+        <div style="background:#F4F4F3;padding:10px 12px;border-left:3px solid #C9A227;display:flex;gap:10px;align-items:flex-start;">
+          <div style="font-size:20px;line-height:1;flex-shrink:0;">🥋</div>
+          <div><div style="font-size:10px;font-weight:900;color:#1C1C1B;margin-bottom:2px;">Technique</div><div style="font-size:9.5px;color:#6F6F6E;line-height:1.4;">Precision and control on every individual technique</div></div>
+        </div>
+        <div style="background:#F4F4F3;padding:10px 12px;border-left:3px solid #C9A227;display:flex;gap:10px;align-items:flex-start;">
+          <div style="font-size:20px;line-height:1;flex-shrink:0;">🥊</div>
+          <div><div style="font-size:10px;font-weight:900;color:#1C1C1B;margin-bottom:2px;">Combinations &amp; Sparring</div><div style="font-size:9.5px;color:#6F6F6E;line-height:1.4;">Techniques applied against a live partner</div></div>
+        </div>
+        <div style="background:#F4F4F3;padding:10px 12px;border-left:3px solid #C9A227;display:flex;gap:10px;align-items:flex-start;">
+          <div style="font-size:20px;line-height:1;flex-shrink:0;">💪</div>
+          <div><div style="font-size:10px;font-weight:900;color:#1C1C1B;margin-bottom:2px;">Fitness</div><div style="font-size:9.5px;color:#6F6F6E;line-height:1.4;">All 5 exercises with full range of motion</div></div>
+        </div>
+        <div style="background:#F4F4F3;padding:10px 12px;border-left:3px solid #C9A227;display:flex;gap:10px;align-items:flex-start;">
+          <div style="font-size:20px;line-height:1;flex-shrink:0;">💥</div>
+          <div><div style="font-size:10px;font-weight:900;color:#1C1C1B;margin-bottom:2px;">Board Breaking</div><div style="font-size:9.5px;color:#6F6F6E;line-height:1.4;">Set-up, distance, and commitment assessed</div></div>
+        </div>
+        <div style="background:#F4F4F3;padding:10px 12px;border-left:3px solid #C9A227;display:flex;gap:10px;align-items:flex-start;">
+          <div style="font-size:20px;line-height:1;flex-shrink:0;">🏆</div>
+          <div><div style="font-size:10px;font-weight:900;color:#1C1C1B;margin-bottom:2px;">Character</div><div style="font-size:9.5px;color:#6F6F6E;line-height:1.4;">Evaluated against the five tenets throughout</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="pfoot"><span class="pn">12</span><span>London TKD · Advanced Classes</span><span></span></div>
+  </div>
+  <div class="page">
+    <div class="sec-head"><div class="sec-num">1</div><div><div class="sec-title">Knowledge</div><div class="sec-sub">Presentation · Theory · Public Speaking · Meditation</div></div></div>
+    <div class="rule-gold"></div>
+    <div class="pc" style="padding-top:0;padding-bottom:4px;">
+      <div class="gsec" style="margin-bottom:5px;padding:9px 12px;"><h3>Presentation</h3><p>Each student is responsible for their own presentation. You must arrive wearing a clean and ironed Dobok with your belt tied correctly. <strong>You must pass the presentation check before your grading begins.</strong> This is not optional — it is the first thing the examiner assesses.</p></div>
+      <div class="gsec" style="margin-bottom:5px;padding:9px 12px;"><h3>Theory Test — 1st Degree: Questions 1–10</h3>
+        <p style="margin-bottom:6px;">Questions are practised in class during the build-up to grading. Know all ten — do not guess. <em style="color:#6F6F6E;">Phrased exactly as they will be asked in your grading.</em></p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:3px;">
+          <div style="background:#fff;padding:5px 8px;border-top:2px solid #C9A227;"><span style="font-size:8.5px;font-weight:900;color:#8a6c10;">Q1 </span><span style="font-size:9.5px;font-weight:700;color:#1C1C1B;">What does Taekwondo mean?</span><div style="font-size:9px;color:#6F6F6E;margin-top:1px;">Hand, foot, and way of life.</div></div>
+          <div style="background:#fff;padding:5px 8px;border-top:2px solid #C9A227;"><span style="font-size:8.5px;font-weight:900;color:#8a6c10;">Q2 </span><span style="font-size:9.5px;font-weight:700;color:#1C1C1B;">What are the tenets?</span><div style="font-size:9px;color:#6F6F6E;margin-top:1px;">Courtesy, integrity, perseverance, indomitable spirit, self-control.</div></div>
+          <div style="background:#fff;padding:5px 8px;border-top:2px solid #C9A227;"><span style="font-size:8.5px;font-weight:900;color:#8a6c10;">Q3 </span><span style="font-size:9.5px;font-weight:700;color:#1C1C1B;">Perseverance is when?</span><div style="font-size:9px;color:#6F6F6E;margin-top:1px;">You keep going, learning from failures, until you reach success.</div></div>
+          <div style="background:#fff;padding:5px 8px;border-top:2px solid #C9A227;"><span style="font-size:8.5px;font-weight:900;color:#8a6c10;">Q4 </span><span style="font-size:9.5px;font-weight:700;color:#1C1C1B;">Maximum power comes from?</span><div style="font-size:9px;color:#6F6F6E;margin-top:1px;">Speed, body weight, accuracy, technique, breath control.</div></div>
+          <div style="background:#fff;padding:5px 8px;border-top:2px solid #C9A227;"><span style="font-size:8.5px;font-weight:900;color:#8a6c10;">Q5 </span><span style="font-size:9.5px;font-weight:700;color:#1C1C1B;">What are patterns?</span><div style="font-size:9px;color:#6F6F6E;margin-top:1px;">Fighting imaginary opponents with correct technique and precision.</div></div>
+          <div style="background:#fff;padding:5px 8px;border-top:2px solid #C9A227;"><span style="font-size:8.5px;font-weight:900;color:#8a6c10;">Q6 </span><span style="font-size:9.5px;font-weight:700;color:#1C1C1B;">Chances in self-defence?</span><div style="font-size:9px;color:#6F6F6E;margin-top:1px;">One.</div></div>
+          <div style="background:#fff;padding:5px 8px;border-top:2px solid #C9A227;"><span style="font-size:8.5px;font-weight:900;color:#8a6c10;">Q7 </span><span style="font-size:9.5px;font-weight:700;color:#1C1C1B;">When can you use TKD?</span><div style="font-size:9px;color:#6F6F6E;margin-top:1px;">Only if someone attacks you first, in self-defence.</div></div>
+          <div style="background:#fff;padding:5px 8px;border-top:2px solid #C9A227;"><span style="font-size:8.5px;font-weight:900;color:#8a6c10;">Q8 </span><span style="font-size:9.5px;font-weight:700;color:#1C1C1B;">L Stance weight distribution?</span><div style="font-size:9px;color:#6F6F6E;margin-top:1px;">70% back leg, 30% front leg.</div></div>
+          <div style="background:#fff;padding:5px 8px;border-top:2px solid #C9A227;"><span style="font-size:8.5px;font-weight:900;color:#8a6c10;">Q9 </span><span style="font-size:9.5px;font-weight:700;color:#1C1C1B;">Correct Walking Stance?</span><div style="font-size:9px;color:#6F6F6E;margin-top:1px;">Back leg straight, front leg slightly bent, shoulder width apart.</div></div>
+          <div style="background:#fff;padding:5px 8px;border-top:2px solid #C9A227;"><span style="font-size:8.5px;font-weight:900;color:#8a6c10;">Q10 </span><span style="font-size:9.5px;font-weight:700;color:#1C1C1B;">Attacking tool of Front Snap Kick?</span><div style="font-size:9px;color:#6F6F6E;margin-top:1px;">The ball of the foot.</div></div>
+        </div>
+      </div>
+      <div class="gsec" style="margin-bottom:5px;padding:9px 12px;">
+        <h3>Public Speaking — 150-word speech on the day</h3>
+        <p style="margin-bottom:5px;">One continuous speech (~50 words per prompt). Prepare this in advance.</p>
+        <div class="speech-q"><div class="speech-qn">Q1 — 50 words</div><div class="speech-qt">Since I started Taekwondo I have learnt...</div></div>
+        <div class="speech-q"><div class="speech-qn">Q2 — 50 words</div><div class="speech-qt">An example of a time I used one of the tenets of Taekwondo was...</div></div>
+        <div class="speech-q" style="margin-bottom:0;"><div class="speech-qn">Q3 — 50 words</div><div class="speech-qt">Next for me in Taekwondo is...</div></div>
+      </div>
+      <div class="gsec" style="margin-bottom:0;padding:9px 12px;"><h3>Meditation — 1st Degree: 3 minutes</h3>
+        <p style="margin-bottom:4px;">Sitting with legs crossed and hands resting on knees, remain totally still and silent for the full three minutes. Any movement or noise counts as a mistake.</p>
+        <div style="background:#C9A227;padding:6px 12px;border-radius:2px;display:inline-block;">
+          <span style="font-size:11px;font-weight:900;color:#1C1C1B;">1st Degree requirement: 3 minutes</span>
+        </div>
+      </div>
+    </div>
+    <div class="pfoot"><span></span><span>London TKD · Advanced Classes</span><span class="pn">13</span></div>
+  </div>
+</div>
+
+<div class="sl">Spread 7 — Section 2: Technical (pp.14–15)</div>
+<div class="spread">
+
+  <!-- PAGE 14: Techniques + Combinations -->
+  <div class="page">
+    <div class="sec-head"><div class="sec-num">2</div><div><div class="sec-title">Technical</div><div class="sec-sub">Techniques · Combinations · Patterns</div></div></div>
+    <div class="rule-gold"></div>
+    <div class="pc" style="padding-top:0;">
+
+      <!-- Techniques -->
+      <div class="gsec">
+        <h3>Individual Techniques — assessed without guidance</h3>
+        <div style="display:flex;flex-direction:column;gap:6px;margin-top:4px;">
+          <div>
+            <div style="font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.1em;color:#1C1C1B;margin-bottom:4px;">Striking</div>
+            <div style="display:flex;flex-wrap:wrap;gap:3px;">
+              <div style="background:#fff;border:1px solid #E8E8E6;padding:4px 9px;font-size:10px;font-weight:700;color:#1C1C1B;border-radius:2px;">Walking Stance Punch</div>
+              <div style="background:#fff;border:1px solid #E8E8E6;padding:4px 9px;font-size:10px;font-weight:700;color:#1C1C1B;border-radius:2px;">Flat Fingertip Thrust</div>
+              <div style="background:#fff;border:1px solid #E8E8E6;padding:4px 9px;font-size:10px;font-weight:700;color:#1C1C1B;border-radius:2px;">Knife Hand Strike</div>
+              <div style="background:#fff;border:1px solid #E8E8E6;padding:4px 9px;font-size:10px;font-weight:700;color:#1C1C1B;border-radius:2px;">Palm Strike</div>
+            </div>
+          </div>
+          <div>
+            <div style="font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.1em;color:#1C1C1B;margin-bottom:4px;">Blocking</div>
+            <div style="display:flex;flex-wrap:wrap;gap:3px;">
+              <div style="background:#fff;border:1px solid #E8E8E6;padding:4px 9px;font-size:10px;font-weight:700;color:#1C1C1B;border-radius:2px;">Low Block</div>
+              <div style="background:#fff;border:1px solid #E8E8E6;padding:4px 9px;font-size:10px;font-weight:700;color:#1C1C1B;border-radius:2px;">Middle Block</div>
+              <div style="background:#fff;border:1px solid #E8E8E6;padding:4px 9px;font-size:10px;font-weight:700;color:#1C1C1B;border-radius:2px;">High Block</div>
+              <div style="background:#fff;border:1px solid #E8E8E6;padding:4px 9px;font-size:10px;font-weight:700;color:#1C1C1B;border-radius:2px;">Guarding Block</div>
+              <div style="background:#fff;border:1px solid #E8E8E6;padding:4px 9px;font-size:10px;font-weight:700;color:#1C1C1B;border-radius:2px;">Wedging Block</div>
+            </div>
+          </div>
+          <div>
+            <div style="font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.1em;color:#1C1C1B;margin-bottom:4px;">Kicking</div>
+            <div style="display:flex;flex-wrap:wrap;gap:3px;">
+              <div style="background:#fff;border:1px solid #E8E8E6;padding:4px 9px;font-size:10px;font-weight:700;color:#1C1C1B;border-radius:2px;">Front Snap Kick</div>
+              <div style="background:#fff;border:1px solid #E8E8E6;padding:4px 9px;font-size:10px;font-weight:700;color:#1C1C1B;border-radius:2px;">Turning Kick</div>
+              <div style="background:#fff;border:1px solid #E8E8E6;padding:4px 9px;font-size:10px;font-weight:700;color:#1C1C1B;border-radius:2px;">Side Kick</div>
+              <div style="background:#fff;border:1px solid #E8E8E6;padding:4px 9px;font-size:10px;font-weight:700;color:#1C1C1B;border-radius:2px;">Back Kick</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Combinations -->
+      <div class="gsec" style="margin-bottom:0;">
+        <h3>Combinations — 1st Degree · All begin and end in L-Stance Middle Guarding Block</h3>
+        <p style="margin-bottom:8px;font-size:10px;color:#3A3A3A;">Perform each combination cleanly in sequence, return to guard, and await the next call. The guard at each end is assessed — not just the techniques between.</p>
+
+        <!-- Combo 1 -->
+        <div style="margin-bottom:8px;">
+          <div style="font-size:9px;font-weight:900;color:#8a6c10;letter-spacing:.14em;text-transform:uppercase;margin-bottom:5px;">Combination 1 — Jab, Cross, Front Kick</div>
+          <div style="display:flex;align-items:flex-start;gap:4px;flex-wrap:nowrap;overflow:hidden;">
+            <div style="width:70px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:4px;"><div style="width:70px;height:100px;background:#C9A22722;border:2px dashed #C9A22788;border-radius:3px;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#8a6c10;text-align:center;padding:4px;">[image]</span></div><div style="font-size:9px;font-weight:700;color:#8a6c10;text-align:center;line-height:1.3;">L-Stance<br>Guard</div></div>
+            <div style="align-self:center;font-size:16px;color:#C9A227;padding-bottom:14px;flex-shrink:0;">→</div>
+            <div style="width:80px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:4px;"><div style="width:80px;height:90px;background:#F4F4F3;border:2px dashed #E8E8E6;border-radius:3px;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#6F6F6E;text-align:center;padding:4px;">[image]</span></div><div style="font-size:9px;font-weight:700;color:#1C1C1B;text-align:center;line-height:1.3;">Jab</div></div>
+            <div style="align-self:center;font-size:16px;color:#C9A227;padding-bottom:14px;flex-shrink:0;">→</div>
+            <div style="width:80px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:4px;"><div style="width:80px;height:90px;background:#F4F4F3;border:2px dashed #E8E8E6;border-radius:3px;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#6F6F6E;text-align:center;padding:4px;">[image]</span></div><div style="font-size:9px;font-weight:700;color:#1C1C1B;text-align:center;line-height:1.3;">Cross</div></div>
+            <div style="align-self:center;font-size:16px;color:#C9A227;padding-bottom:14px;flex-shrink:0;">→</div>
+            <div style="width:80px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:4px;"><div style="width:80px;height:90px;background:#F4F4F3;border:2px dashed #E8E8E6;border-radius:3px;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#6F6F6E;text-align:center;padding:4px;">[image]</span></div><div style="font-size:9px;font-weight:700;color:#1C1C1B;text-align:center;line-height:1.3;">Front Kick</div></div>
+            <div style="align-self:center;font-size:16px;color:#C9A227;padding-bottom:14px;flex-shrink:0;">→</div>
+            <div style="width:70px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:4px;"><div style="width:70px;height:100px;background:#C9A22722;border:2px dashed #C9A22788;border-radius:3px;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#8a6c10;text-align:center;padding:4px;">[image]</span></div><div style="font-size:9px;font-weight:700;color:#8a6c10;text-align:center;line-height:1.3;">L-Stance<br>Guard</div></div>
+          </div>
+          <p style="font-size:9.5px;color:#6F6F6E;margin-top:4px;line-height:1.4;">The jab creates the opening, the cross sets the distance, the front kick closes it.</p>
+        </div>
+
+        <!-- Combo 2 -->
+        <div style="margin-bottom:8px;">
+          <div style="font-size:9px;font-weight:900;color:#8a6c10;letter-spacing:.14em;text-transform:uppercase;margin-bottom:5px;">Combination 2 — Front Kick, Turning Kick</div>
+          <div style="display:flex;align-items:flex-start;gap:4px;flex-wrap:nowrap;overflow:hidden;">
+            <div style="width:70px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:4px;"><div style="width:70px;height:100px;background:#C9A22722;border:2px dashed #C9A22788;border-radius:3px;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#8a6c10;text-align:center;padding:4px;">[image]</span></div><div style="font-size:9px;font-weight:700;color:#8a6c10;text-align:center;line-height:1.3;">L-Stance<br>Guard</div></div>
+            <div style="align-self:center;font-size:16px;color:#C9A227;padding-bottom:14px;flex-shrink:0;">→</div>
+            <div style="width:80px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:4px;"><div style="width:80px;height:90px;background:#F4F4F3;border:2px dashed #E8E8E6;border-radius:3px;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#6F6F6E;text-align:center;padding:4px;">[image]</span></div><div style="font-size:9px;font-weight:700;color:#1C1C1B;text-align:center;line-height:1.3;">Front Kick</div></div>
+            <div style="align-self:center;font-size:16px;color:#C9A227;padding-bottom:14px;flex-shrink:0;">→</div>
+            <div style="width:80px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:4px;"><div style="width:80px;height:90px;background:#F4F4F3;border:2px dashed #E8E8E6;border-radius:3px;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#6F6F6E;text-align:center;padding:4px;">[image]</span></div><div style="font-size:9px;font-weight:700;color:#1C1C1B;text-align:center;line-height:1.3;">Turning Kick</div></div>
+            <div style="align-self:center;font-size:16px;color:#C9A227;padding-bottom:14px;flex-shrink:0;">→</div>
+            <div style="width:70px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:4px;"><div style="width:70px;height:100px;background:#C9A22722;border:2px dashed #C9A22788;border-radius:3px;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#8a6c10;text-align:center;padding:4px;">[image]</span></div><div style="font-size:9px;font-weight:700;color:#8a6c10;text-align:center;line-height:1.3;">L-Stance<br>Guard</div></div>
+          </div>
+          <p style="font-size:9.5px;color:#6F6F6E;margin-top:4px;line-height:1.4;">Double kick combination. The front kick disrupts distance; the turning kick follows to the body or head.</p>
+        </div>
+
+        <!-- Combo 3 -->
+        <div style="margin-bottom:0;">
+          <div style="font-size:9px;font-weight:900;color:#8a6c10;letter-spacing:.14em;text-transform:uppercase;margin-bottom:5px;">Combination 3 — Side Kick, Back Kick</div>
+          <div style="display:flex;align-items:flex-start;gap:4px;flex-wrap:nowrap;overflow:hidden;">
+            <div style="width:70px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:4px;"><div style="width:70px;height:100px;background:#C9A22722;border:2px dashed #C9A22788;border-radius:3px;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#8a6c10;text-align:center;padding:4px;">[image]</span></div><div style="font-size:9px;font-weight:700;color:#8a6c10;text-align:center;line-height:1.3;">L-Stance<br>Guard</div></div>
+            <div style="align-self:center;font-size:16px;color:#C9A227;padding-bottom:14px;flex-shrink:0;">→</div>
+            <div style="width:80px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:4px;"><div style="width:80px;height:90px;background:#F4F4F3;border:2px dashed #E8E8E6;border-radius:3px;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#6F6F6E;text-align:center;padding:4px;">[image]</span></div><div style="font-size:9px;font-weight:700;color:#1C1C1B;text-align:center;line-height:1.3;">Side Kick</div></div>
+            <div style="align-self:center;font-size:16px;color:#C9A227;padding-bottom:14px;flex-shrink:0;">→</div>
+            <div style="width:80px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:4px;"><div style="width:80px;height:90px;background:#F4F4F3;border:2px dashed #E8E8E6;border-radius:3px;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#6F6F6E;text-align:center;padding:4px;">[image]</span></div><div style="font-size:9px;font-weight:700;color:#1C1C1B;text-align:center;line-height:1.3;">Back Kick</div></div>
+            <div style="align-self:center;font-size:16px;color:#C9A227;padding-bottom:14px;flex-shrink:0;">→</div>
+            <div style="width:70px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:4px;"><div style="width:70px;height:100px;background:#C9A22722;border:2px dashed #C9A22788;border-radius:3px;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#8a6c10;text-align:center;padding:4px;">[image]</span></div><div style="font-size:9px;font-weight:700;color:#8a6c10;text-align:center;line-height:1.3;">L-Stance<br>Guard</div></div>
+          </div>
+          <p style="font-size:9.5px;color:#6F6F6E;margin-top:4px;line-height:1.4;">Direction-change combination. The side kick drives your opponent back; the back kick is a powerful follow-through.</p>
+        </div>
+
+      </div>
+    </div>
+    <div class="pfoot"><span class="pn">14</span><span>London TKD · Advanced Classes</span><span></span></div>
+  </div>
+
+  <!-- PAGE 15: Patterns intro — leads into pp.16–19 -->
+  <div class="page">
+    <div style="padding:18px 24px 0;">
+      <div style="font-size:9px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#C9A227;margin-bottom:6px;">Section 2 — Technical · Patterns</div>
+      <div class="jt" style="padding:0;"><span class="a">Advanced</span><span class="b" style="display:block;">Patterns</span></div>
+      <div style="width:30px;height:3px;background:var(--gold);margin:8px 0 12px;"></div>
+    </div>
+    <div class="pc" style="display:flex;flex-direction:column;">
+      <p class="body">Patterns are sequences of techniques performed against imaginary opponents. Every movement has a purpose. Performing a pattern well demonstrates not just technical ability, but your understanding of Taekwondo as a martial art.</p>
+      <p class="body" style="margin-bottom:10px;">Both patterns are performed in your own time. Performance is assessed on the number of mistakes committed.</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px;">
+        <div style="background:#F4F4F3;padding:12px;border-top:3px solid #C9A227;">
+          <div style="font-size:20px;font-weight:900;color:#1C1C1B;margin-bottom:3px;">Chon-Ji</div>
+          <div style="font-size:10px;font-weight:700;color:#6F6F6E;margin-bottom:5px;">19 movements · Walking Stance throughout</div>
+          <div style="font-size:10.5px;color:#3A3A3A;line-height:1.55;margin-bottom:16px;">Low blocks, middle blocks, and middle punches in a cross-shaped floor pattern. Your first Advanced pattern — precise and disciplined.</div>
+          <svg viewBox="0 0 130 130" width="100%" style="max-width:160px;display:block;margin:8px auto 0;">
+            <line x1="65" y1="8" x2="65" y2="118" stroke="#1C1C1B" stroke-width="2"/>
+            <line x1="15" y1="63" x2="115" y2="63" stroke="#1C1C1B" stroke-width="2"/>
+            <circle cx="65" cy="8" r="6" fill="#C9A227"/>
+            <circle cx="65" cy="118" r="6" fill="#C9A227"/>
+            <circle cx="15" cy="63" r="6" fill="#C9A227"/>
+            <circle cx="115" cy="63" r="6" fill="#C9A227"/>
+          </svg>
+        </div>
+        <div style="background:#F4F4F3;padding:12px;border-top:3px solid #C9A227;">
+          <div style="font-size:20px;font-weight:900;color:#1C1C1B;margin-bottom:3px;">Dan-Gun</div>
+          <div style="font-size:10px;font-weight:700;color:#6F6F6E;margin-bottom:5px;">21 movements · Walking Stance + L-Stance</div>
+          <div style="font-size:10.5px;color:#3A3A3A;line-height:1.55;margin-bottom:16px;">High punches throughout, with knife-hand and rising blocks. More demanding than Chon-Ji — a test of memory and precision under pressure.</div>
+          <svg viewBox="0 0 130 130" width="100%" style="max-width:160px;display:block;margin:8px auto 0;">
+            <line x1="65" y1="12" x2="65" y2="118" stroke="#1C1C1B" stroke-width="2"/>
+            <line x1="35" y1="12" x2="95" y2="12" stroke="#1C1C1B" stroke-width="2"/>
+            <line x1="35" y1="118" x2="95" y2="118" stroke="#1C1C1B" stroke-width="2"/>
+            <circle cx="65" cy="12" r="6" fill="#C9A227"/>
+            <circle cx="35" cy="12" r="5" fill="#C9A227"/>
+            <circle cx="95" cy="12" r="5" fill="#C9A227"/>
+            <circle cx="65" cy="118" r="6" fill="#C9A227"/>
+            <circle cx="35" cy="118" r="5" fill="#C9A227"/>
+            <circle cx="95" cy="118" r="5" fill="#C9A227"/>
+          </svg>
+        </div>
+      </div>
+      <div style="background:#fff;padding:10px 14px;border:1px solid #E8E8E6;border-top:3px solid #C9A227;margin-bottom:8px;">
+        <div style="font-size:10px;font-weight:900;text-transform:uppercase;letter-spacing:.06em;color:#1C1C1B;margin-bottom:6px;">Grading standard — 1st Degree</div>
+        <div style="display:flex;gap:16px;">
+          <div><div style="font-size:22px;font-weight:900;color:#C9A227;">0</div><div style="font-size:10px;color:#1C1C1B;font-weight:700;">Majors<br>permitted</div></div>
+          <div style="width:1px;background:#E8E8E6;"></div>
+          <div><div style="font-size:22px;font-weight:900;color:#1C1C1B;">3</div><div style="font-size:10px;color:#1C1C1B;font-weight:700;">Minors<br>maximum</div></div>
+          <div style="width:1px;background:#E8E8E6;"></div>
+          <div style="flex:1;"><p style="font-size:10.5px;color:#3A3A3A;line-height:1.55;">A <strong>minor</strong> is corrected after being highlighted. A <strong>major</strong> continues after being highlighted.</p></div>
+        </div>
+      </div>
+      <div style="margin-top:auto;margin-bottom:10px;background:#1C1C1B;padding:12px 16px;border-radius:2px;border-left:3px solid #C9A227;">
+        <div style="font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#C9A227;margin-bottom:6px;">Full step-by-step references</div>
+        <div style="display:flex;gap:16px;">
+          <div style="color:#fff;font-size:11px;"><strong>Chon-Ji</strong> — pages 16–17</div>
+          <div style="color:#fff;font-size:11px;"><strong>Dan-Gun</strong> — pages 18–19</div>
+        </div>
+      </div>
+    </div>
+    <div class="pfoot"><span></span><span>London TKD · Advanced Classes</span><span class="pn">15</span></div>
+  </div>
+</div>
+
+<div class="sl">Spread 8 — Chon-Ji Pattern Reference (pp.16–17) — Section 2: Technical</div>
+<div class="spread">
+  <div class="page">
+    <div style="padding:18px 24px 0;"><div style="font-size:9px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#C9A227;margin-bottom:6px;">Section 2 — Technical · Pattern Reference</div>
+      <div class="pn">Chon-Ji</div>
+      <span class="pl">Advanced Class Pattern · 19 movements · Steps 1–8</span>
+      <p style="font-size:11px;color:#3A3A3A;line-height:1.6;margin-bottom:10px;"><strong>Chon-Ji</strong> is a 19-movement pattern performed entirely in Walking Stance. It is structured in two equal sections — each section consists of alternating blocks and punches performed in four directions. The first section uses the Lower Outer Forearm Block; the second introduces the Middle Inner Forearm Block. The overall floor pattern traces a cross shape.</p>
+    </div>
+    <div style="padding:0 24px;"><div style="display:flex;flex-wrap:wrap;gap:3px;"><div style="position:relative;display:inline-block;"><div style="width:112px;height:112px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Low L</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">1</div></div><div style="position:relative;display:inline-block;"><div style="width:112px;height:112px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Punch R</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">2</div></div><div style="position:relative;display:inline-block;"><div style="width:112px;height:112px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Low R</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">3</div></div><div style="position:relative;display:inline-block;"><div style="width:112px;height:112px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Punch L</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">4</div></div><div style="position:relative;display:inline-block;"><div style="width:112px;height:112px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Low L</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">5</div></div><div style="position:relative;display:inline-block;"><div style="width:112px;height:112px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Punch R</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">6</div></div><div style="position:relative;display:inline-block;"><div style="width:112px;height:112px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Low R</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">7</div></div><div style="position:relative;display:inline-block;"><div style="width:112px;height:112px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Punch L</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">8</div></div></div></div>
+    <div style="height:6px"></div>
+    <div style="padding:0 24px;display:flex;gap:14px;align-items:stretch;flex:1;">
+      <div style="flex:1;"><div class="pmoves"><div class="pmove"><span class="mn">1. </span><span class="mt">Lower Outer Forearm Block</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">2. </span><span class="mt">Middle Punch</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">3. </span><span class="mt">Lower Outer Forearm Block</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">4. </span><span class="mt">Middle Punch</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">5. </span><span class="mt">Lower Outer Forearm Block</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">6. </span><span class="mt">Middle Punch</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">7. </span><span class="mt">Lower Outer Forearm Block</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">8. </span><span class="mt">Middle Punch</span><span class="ms"> — Walking Stance</span></div></div></div>
+      <div style="flex-shrink:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;">
+        <div style="width:240px;height:260px;background:#88820;border:2px dashed #88860;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#888;letter-spacing:.06em;">?</div><div style="font-size:8px;color:#88899;text-align:center;padding:0 4px;line-height:1.3;">p_mblock_l</div></div>
+        <div style="font-size:8.5px;color:#6F6F6E;text-align:center;margin-top:5px;">Middle Inner Forearm Block</div>
+      </div>
+    </div>
+    <div class="pfoot" style="margin-top:auto;"><span class="pn">16</span><span>London TKD · Advanced Classes</span><span></span></div>
+  </div>
+  <div class="page">
+    <div style="padding:18px 24px 0;"><div style="font-size:9px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#C9A227;margin-bottom:6px;">Section 2 — Technical · Pattern Reference</div>
+      <div class="pn">Chon-Ji</div>
+      <span class="pl">Steps 9–19</span>
+    </div>
+    <div style="padding:0 24px;"><div style="display:flex;flex-wrap:wrap;gap:3px;"><div style="position:relative;display:inline-block;"><div style="width:106px;height:106px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Mid L</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">9</div></div><div style="position:relative;display:inline-block;"><div style="width:106px;height:106px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Punch R</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">10</div></div><div style="position:relative;display:inline-block;"><div style="width:106px;height:106px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Mid R</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">11</div></div><div style="position:relative;display:inline-block;"><div style="width:106px;height:106px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Punch L</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">12</div></div><div style="position:relative;display:inline-block;"><div style="width:106px;height:106px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Mid L</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">13</div></div><div style="position:relative;display:inline-block;"><div style="width:106px;height:106px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Punch R</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">14</div></div><div style="position:relative;display:inline-block;"><div style="width:106px;height:106px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Mid R</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">15</div></div><div style="position:relative;display:inline-block;"><div style="width:106px;height:106px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Punch L</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">16</div></div></div></div>
+    <div style="height:5px"></div><div style="padding:0 24px;display:flex;gap:12px;">
+      <div style="flex:1;"><div class="pmoves"><div class="pmove"><span class="mn">9. </span><span class="mt">Middle Inner Forearm Block</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">10. </span><span class="mt">Middle Punch</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">11. </span><span class="mt">Middle Inner Forearm Block</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">12. </span><span class="mt">Middle Punch</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">13. </span><span class="mt">Middle Inner Forearm Block</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">14. </span><span class="mt">Middle Punch</span><span class="ms"> — Walking Stance</span></div></div></div>
+      <div style="flex:1;"><div class="pmoves"><div class="pmove"><span class="mn">15. </span><span class="mt">Middle Inner Forearm Block</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">16. </span><span class="mt">Middle Punch</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">17. </span><span class="mt">Middle Punch</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">18. </span><span class="mt">Middle Punch</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">19. </span><span class="mt">Middle Punch</span><span class="ms"> — Walking Stance</span></div></div></div>
+    </div>
+    <div style="padding:0 24px;margin-top:auto;display:flex;flex-direction:column;gap:6px;">
+      <div class="pquote"><em>"Though simple in structure, Chon-Ji introduces the concept of purposeful movement — each block and punch deliberate, each stance grounded. It is the beginning of understanding."</em></div>
+      <div style="background:#F4F4F3;padding:12px 14px;">
+        <div style="font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.1em;color:#1C1C1B;margin-bottom:8px;">Key points for Chon-Ji</div>
+        <div style="display:flex;flex-direction:column;gap:5px;">
+          <div style="font-size:10.5px;color:#3A3A3A;padding-left:12px;position:relative;line-height:1.55;"><span style="position:absolute;left:0;color:#C9A227;font-weight:900;">•</span>All movements in Walking Stance throughout — no stance changes in this pattern</div>
+          <div style="font-size:10.5px;color:#3A3A3A;padding-left:12px;position:relative;line-height:1.55;"><span style="position:absolute;left:0;color:#C9A227;font-weight:900;">•</span>Section one (steps 1–8): Lower Outer Forearm Block then Middle Punch, alternating left and right</div>
+          <div style="font-size:10.5px;color:#3A3A3A;padding-left:12px;position:relative;line-height:1.55;"><span style="position:absolute;left:0;color:#C9A227;font-weight:900;">•</span>Section two (steps 9–19): Middle Inner Forearm Block replaces the low block — the most common mistake in this pattern</div>
+          <div style="font-size:10.5px;color:#3A3A3A;padding-left:12px;position:relative;line-height:1.55;"><span style="position:absolute;left:0;color:#C9A227;font-weight:900;">•</span>Final three punches (steps 17–19): same stance position, alternating hands only</div>
+          <div style="font-size:10.5px;color:#3A3A3A;padding-left:12px;position:relative;line-height:1.55;"><span style="position:absolute;left:0;color:#C9A227;font-weight:900;">•</span>Maximum 3 minor mistakes permitted — 0 majors. Know every step before your grading</div>
+        </div>
+      </div>
+    </div>
+    <div class="pfoot" style="margin-top:auto;"><span></span><span>London TKD · Advanced Classes</span><span class="pn">17</span></div>
+  </div>
+</div>
+
+<div class="sl">Spread 9 — Dan-Gun Pattern Reference (pp.18–19) — Section 2: Technical</div>
+<div class="spread">
+  <div class="page">
+    <div style="padding:18px 24px 0;"><div style="font-size:9px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#C9A227;margin-bottom:6px;">Section 2 — Technical · Pattern Reference</div>
+      <div class="pn">Dan-Gun</div>
+      <span class="pl">Advanced Class Pattern · 21 movements · Steps 1–10</span>
+      <p style="font-size:11px;color:#3A3A3A;line-height:1.6;margin-bottom:10px;"><strong>Dan-Gun</strong> is a 21-movement pattern using Walking Stance and L-Stance. All punches in this pattern are delivered at high section — there are no middle punches. The pattern introduces Knife-Hand Guarding Blocks, Twin Outer Forearm Blocks, Rising Blocks, and Outward Knife-Hand Strikes. The floor pattern traces a capital-I shape.</p>
+    </div>
+    <div style="padding:0 24px;"><div style="display:flex;flex-wrap:wrap;gap:3px;"><div style="position:relative;display:inline-block;"><div style="width:107px;height:107px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Guard L</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">1</div></div><div style="position:relative;display:inline-block;"><div style="width:107px;height:107px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Hi R</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">2</div></div><div style="position:relative;display:inline-block;"><div style="width:107px;height:107px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Guard R</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">3</div></div><div style="position:relative;display:inline-block;"><div style="width:107px;height:107px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Punch L</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">4</div></div><div style="position:relative;display:inline-block;"><div style="width:107px;height:107px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Low L</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">5</div></div><div style="position:relative;display:inline-block;"><div style="width:107px;height:107px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Hi R</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">6</div></div><div style="position:relative;display:inline-block;"><div style="width:107px;height:107px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Hi L</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">7</div></div><div style="position:relative;display:inline-block;"><div style="width:107px;height:107px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Hi R</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">8</div></div><div style="position:relative;display:inline-block;"><div style="width:107px;height:107px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Guard R</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">9</div></div><div style="position:relative;display:inline-block;"><div style="width:107px;height:107px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Hi R</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">10</div></div></div></div>
+    <div style="height:6px"></div>
+    <div style="padding:0 24px;display:flex;gap:14px;align-items:stretch;flex:1;">
+      <div style="flex:1;"><div class="pmoves"><div class="pmove"><span class="mn">1. </span><span class="mt">Knife-Hand Guarding Block</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">2. </span><span class="mt">High Punch</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">3. </span><span class="mt">Knife-Hand Guarding Block</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">4. </span><span class="mt">High Punch</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">5. </span><span class="mt">Lower Outer Forearm Block</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">6. </span><span class="mt">High Punch</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">7. </span><span class="mt">High Punch</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">8. </span><span class="mt">High Punch</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">9. </span><span class="mt">Twin Outer Forearm Block</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">10. </span><span class="mt">High Punch</span><span class="ms"> — Walking Stance</span></div></div></div>
+      <div style="flex-shrink:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;">
+        <div style="width:240px;height:260px;background:#88820;border:2px dashed #88860;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#888;letter-spacing:.06em;">?</div><div style="font-size:8px;color:#88899;text-align:center;padding:0 4px;line-height:1.3;">p_guard_r</div></div>
+        <div style="font-size:8.5px;color:#6F6F6E;text-align:center;margin-top:5px;">Twin Outer Forearm Block</div>
+      </div>
+    </div>
+    <div class="pfoot" style="margin-top:auto;"><span class="pn">18</span><span>London TKD · Advanced Classes</span><span></span></div>
+  </div>
+  <div class="page">
+    <div style="padding:18px 24px 0;"><div style="font-size:9px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#C9A227;margin-bottom:6px;">Section 2 — Technical · Pattern Reference</div>
+      <div class="pn">Dan-Gun</div>
+      <span class="pl">Steps 11–21</span>
+    </div>
+    <div style="padding:0 24px;"><div style="display:flex;flex-wrap:wrap;gap:3px;"><div style="position:relative;display:inline-block;"><div style="width:100px;height:100px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Guard L</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">11</div></div><div style="position:relative;display:inline-block;"><div style="width:100px;height:100px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Hi L</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">12</div></div><div style="position:relative;display:inline-block;"><div style="width:100px;height:100px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Low L</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">13</div></div><div style="position:relative;display:inline-block;"><div style="width:100px;height:100px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Hi R</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">14</div></div><div style="position:relative;display:inline-block;"><div style="width:100px;height:100px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Hi L</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">15</div></div><div style="position:relative;display:inline-block;"><div style="width:100px;height:100px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Hi R</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">16</div></div><div style="position:relative;display:inline-block;"><div style="width:100px;height:100px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Hi L</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">17</div></div><div style="position:relative;display:inline-block;"><div style="width:100px;height:100px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Knife R</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">18</div></div><div style="position:relative;display:inline-block;"><div style="width:100px;height:100px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Hi R</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">19</div></div><div style="position:relative;display:inline-block;"><div style="width:100px;height:100px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Knife L</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">20</div></div><div style="position:relative;display:inline-block;"><div style="width:100px;height:100px;background:#f4f4f3;border:1px dashed #ccc;display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#999;text-align:center;">Hi L</span></div><div style="position:absolute;top:4px;left:4px;background:#E30513;color:#fff;font-weight:900;font-size:9.5px;width:19px;height:19px;border-radius:2px;display:flex;align-items:center;justify-content:center;">21</div></div></div></div>
+    <div style="height:5px"></div><div style="padding:0 24px;display:flex;gap:12px;">
+      <div style="flex:1;"><div class="pmoves"><div class="pmove"><span class="mn">11. </span><span class="mt">Twin Outer Forearm Block</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">12. </span><span class="mt">High Punch</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">13. </span><span class="mt">Lower Outer Forearm Block</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">14. </span><span class="mt">Rising Block</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">15. </span><span class="mt">Rising Block</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">16. </span><span class="mt">Rising Block</span><span class="ms"> — Walking Stance</span></div></div></div>
+      <div style="flex:1;"><div class="pmoves"><div class="pmove"><span class="mn">17. </span><span class="mt">Rising Block</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">18. </span><span class="mt">Outward Knife-Hand Strike</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">19. </span><span class="mt">High Punch</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">20. </span><span class="mt">Outward Knife-Hand Strike</span><span class="ms"> — Walking Stance</span></div><div class="pmove"><span class="mn">21. </span><span class="mt">High Punch</span><span class="ms"> — Walking Stance</span></div></div></div>
+    </div>
+    <div style="padding:0 24px;margin-top:auto;display:flex;flex-direction:column;gap:6px;">
+      <div class="pquote"><em>"Through Dan-Gun, practitioners refine technique and connect with the deeper intent behind each movement. Precision, aspiration, and controlled power — in one pattern."</em></div>
+      <div style="background:#F4F4F3;padding:10px 14px;">
+        <div style="font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.1em;color:#1C1C1B;margin-bottom:5px;">Key points for Dan-Gun</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;">
+          <div style="font-size:10px;color:#3A3A3A;padding-left:10px;position:relative;line-height:1.5;"><span style="position:absolute;left:0;color:#C9A227;">•</span>All punches are high — no middle punches in Dan-Gun</div>
+          <div style="font-size:10px;color:#3A3A3A;padding-left:10px;position:relative;line-height:1.5;"><span style="position:absolute;left:0;color:#C9A227;">•</span>Knife-hand guarding blocks at steps 1, 3 and 9, 11</div>
+          <div style="font-size:10px;color:#3A3A3A;padding-left:10px;position:relative;line-height:1.5;"><span style="position:absolute;left:0;color:#C9A227;">•</span>Rising blocks at steps 14–17 — four consecutive</div>
+          <div style="font-size:10px;color:#3A3A3A;padding-left:10px;position:relative;line-height:1.5;"><span style="position:absolute;left:0;color:#C9A227;">•</span>Outward knife-hand strikes finish each final sequence</div>
+        </div>
+      </div>
+    </div>
+    <div class="pfoot" style="margin-top:auto;"><span></span><span>London TKD · Advanced Classes</span><span class="pn">19</span></div>
+  </div>
+</div>
+
+<div class="sl">Spread 10 — Section 3: Physical & Section 4: Power (pp.20–21)</div>
+<div class="spread">
+  <div class="page">
+    <div class="sec-head"><div class="sec-num">3</div><div><div class="sec-title">Physical</div><div class="sec-sub">Sparring · Fitness</div></div></div>
+    <div class="rule-gold"></div>
+    <div class="pc" style="padding-top:0;">
+      <div class="gsec"><h3>Sparring — 1st Degree: 1 Round of 1 Minute</h3>
+        <p style="margin-bottom:5px;">Light touch sparring. You will be assessed on your understanding of combat. This includes but is not limited to:</p>
+        <ul><li>Good choice of attacking techniques at the correct range and moment</li><li>Effective blocking and dodging of incoming attacks</li><li>Counter attacking immediately and deliberately</li><li>Management of distance and timing throughout the round</li></ul>
+        <p style="margin-top:6px;">Any excessive contact demonstrates a lack of self-control and will be counted as a Minor Mistake. Light touch is the standard — it is not an excuse for passivity.</p>
+      </div>
+      <div class="gsec" style="margin-bottom:0;"><h3>Fitness Test — 1st Degree Targets</h3>
+        <p style="margin-bottom:8px;">Performed for a set number of repetitions. Full range of motion required throughout — a rep performed without full range of motion will not be counted.</p>
+        <div style="display:flex;flex-direction:column;gap:3px;">
+          <div style="background:#fff;border-left:3px solid #C9A227;padding:7px 12px;display:flex;align-items:center;gap:12px;">
+            <div style="flex-shrink:0;width:76px;"><div style="font-size:10.5px;font-weight:900;color:#1C1C1B;">High Knees</div><div style="font-size:12px;font-weight:900;color:#C9A227;">×50</div></div>
+            <div style="font-size:10px;color:#3A3A3A;line-height:1.45;flex:1;">Knees to hip height, arms pumping. Keep core engaged and posture upright throughout.</div>
+          </div>
+          <div style="background:#fff;border-left:3px solid #C9A227;padding:7px 12px;display:flex;align-items:center;gap:12px;">
+            <div style="flex-shrink:0;width:76px;"><div style="font-size:10.5px;font-weight:900;color:#1C1C1B;">Press-Ups</div><div style="font-size:12px;font-weight:900;color:#C9A227;">×10</div></div>
+            <div style="font-size:10px;color:#3A3A3A;line-height:1.45;flex:1;">Chest to floor, arms fully extended at the top. Straight body — no raised hips. Half-reps do not count.</div>
+          </div>
+          <div style="background:#fff;border-left:3px solid #C9A227;padding:7px 12px;display:flex;align-items:center;gap:12px;">
+            <div style="flex-shrink:0;width:76px;"><div style="font-size:10.5px;font-weight:900;color:#1C1C1B;">Squats</div><div style="font-size:12px;font-weight:900;color:#C9A227;">×20</div></div>
+            <div style="font-size:10px;color:#3A3A3A;line-height:1.45;flex:1;">Hips below parallel. Knees track over toes. Builds the stance depth needed for strong technique.</div>
+          </div>
+          <div style="background:#fff;border-left:3px solid #C9A227;padding:7px 12px;display:flex;align-items:center;gap:12px;">
+            <div style="flex-shrink:0;width:76px;"><div style="font-size:10.5px;font-weight:900;color:#1C1C1B;">Sit-Ups</div><div style="font-size:12px;font-weight:900;color:#C9A227;">×20</div></div>
+            <div style="font-size:10px;color:#3A3A3A;line-height:1.45;flex:1;">Shoulders to floor, elbows to knees. Controlled descent. Core endurance supports sparring stamina.</div>
+          </div>
+          <div style="background:#fff;border-left:3px solid #C9A227;padding:7px 12px;display:flex;align-items:center;gap:12px;">
+            <div style="flex-shrink:0;width:76px;"><div style="font-size:10.5px;font-weight:900;color:#1C1C1B;">Star Jumps</div><div style="font-size:12px;font-weight:900;color:#C9A227;">×75</div></div>
+            <div style="font-size:10px;color:#3A3A3A;line-height:1.45;flex:1;">Full arm extension, feet clear of the floor. Your stamina benchmark — pace yourself through the first 50.</div>
+          </div>
+        </div>
+        <div style="height:8px"></div>
+        <div style="background:#FDF8EC;border-left:3px solid #C9A227;padding:10px 12px;border-radius:0 3px 3px 0;">
+          <p style="font-size:11px;color:#3A3A3A;line-height:1.6;">The fitness test is a test of character as much as fitness. The student who maintains full range of motion when tired is demonstrating the discipline of a Black Belt.</p>
+        </div>
+      </div>
+    </div>
+    <div class="pfoot"><span class="pn">20</span><span>London TKD · Advanced Classes</span><span></span></div>
+  </div>
+  <div class="page">
+    <div class="sec-head"><div class="sec-num">4</div><div><div class="sec-title">Power</div><div class="sec-sub">Breaking</div></div></div>
+    <div class="rule-gold"></div>
+    <div class="pc" style="padding-top:0;display:flex;flex-direction:column;">
+      <div class="gsec"><h3>Breaking — 1st Degree: 1 Technique, 1 Board</h3>
+        <p>Students must demonstrate an accurate measure of their technique — highlighting the correct attacking tool and distance before attempting the break. Precision and control in the set-up is assessed, not just the break itself.</p>
+        <div style="display:flex;gap:8px;margin-top:10px;">
+          <div style="flex:1;background:#fff;border:1px solid #E8E8E6;border-top:2px solid #C9A227;padding:10px;display:flex;flex-direction:column;align-items:center;gap:6px;">
+            <div style="width:110px;height:110px;background:#7a5a8a20;border:2px dashed #7a5a8a60;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#7a5a8a;letter-spacing:.06em;">CHARLOTTE</div><div style="font-size:8px;color:#7a5a8a99;text-align:center;padding:0 4px;line-height:1.3;">Side Kick L</div></div>
+            <div style="text-align:center;"><div style="font-size:11px;font-weight:900;color:#1C1C1B;">Side Kick</div><div style="font-size:10px;color:#6F6F6E;margin-top:2px;line-height:1.4;">Heel / blade of foot<br>Opponent to the side</div></div>
+          </div>
+          <div style="flex:1;background:#fff;border:1px solid #E8E8E6;border-top:2px solid #C9A227;padding:10px;display:flex;flex-direction:column;align-items:center;gap:6px;">
+            <div style="width:110px;height:110px;background:#4a6fa520;border:2px dashed #4a6fa560;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#4a6fa5;letter-spacing:.06em;">ALEX</div><div style="font-size:8px;color:#4a6fa599;text-align:center;padding:0 4px;line-height:1.3;">WS Punch R</div></div>
+            <div style="text-align:center;"><div style="font-size:11px;font-weight:900;color:#1C1C1B;">Elbow Strike</div><div style="font-size:10px;color:#6F6F6E;margin-top:2px;line-height:1.4;">Point of the elbow<br>Opponent at close range</div></div>
+          </div>
+        </div>
+        <p style="margin-top:8px;font-size:11px;color:#3A3A3A;line-height:1.6;">Every London TKD Black Belt has broken a wooden board. The break itself is the result of correct technique, correct distance, and full commitment — if all three are present, the board will break.</p>
+      </div>
+      <div class="gsec">
+        <h3>The Set-Up — What the Examiner Assesses</h3>
+        <p style="margin-bottom:6px;">The break does not begin when you strike the board. It begins the moment you step forward to measure your distance. The examiner is watching from that point.</p>
+        <div style="display:flex;flex-direction:column;gap:4px;">
+          <div style="display:flex;gap:8px;align-items:flex-start;padding:5px 0;border-bottom:1px solid #E8E8E6;">
+            <div style="width:18px;height:18px;background:#C9A227;border-radius:2px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:9px;color:#1C1C1B;flex-shrink:0;">1</div>
+            <div style="font-size:10.5px;color:#3A3A3A;line-height:1.5;"><strong style="color:#1C1C1B;">Step forward and measure.</strong> Take your fighting stance at the correct distance. Show control and composure — no rushing.</div>
+          </div>
+          <div style="display:flex;gap:8px;align-items:flex-start;padding:5px 0;border-bottom:1px solid #E8E8E6;">
+            <div style="width:18px;height:18px;background:#C9A227;border-radius:2px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:9px;color:#1C1C1B;flex-shrink:0;">2</div>
+            <div style="font-size:10.5px;color:#3A3A3A;line-height:1.5;"><strong style="color:#1C1C1B;">Identify your attacking tool.</strong> Touch or indicate the correct contact surface clearly before attempting. This is an assessed step.</div>
+          </div>
+          <div style="display:flex;gap:8px;align-items:flex-start;padding:5px 0;border-bottom:1px solid #E8E8E6;">
+            <div style="width:18px;height:18px;background:#C9A227;border-radius:2px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:9px;color:#1C1C1B;flex-shrink:0;">3</div>
+            <div style="font-size:10.5px;color:#3A3A3A;line-height:1.5;"><strong style="color:#1C1C1B;">Commit fully.</strong> Hesitation causes failed breaks. Once you begin, follow through completely — technique and power together.</div>
+          </div>
+          <div style="display:flex;gap:8px;align-items:flex-start;padding:5px 0;">
+            <div style="width:18px;height:18px;background:#C9A227;border-radius:2px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:9px;color:#1C1C1B;flex-shrink:0;">4</div>
+            <div style="font-size:10.5px;color:#3A3A3A;line-height:1.5;"><strong style="color:#1C1C1B;">Return to guard.</strong> After the break, step back into L-Stance Middle Guarding Block. The grading does not end until you are back in guard.</div>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:auto;background:#1C1C1B;padding:13px 16px;border-radius:2px;border-top:3px solid #C9A227;">
+        <div style="font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#C9A227;margin-bottom:8px;">The grading in full — 1st Degree</div>
+        <div style="display:flex;flex-direction:column;gap:5px;">
+          <div style="display:flex;align-items:center;gap:10px;"><div style="width:22px;height:22px;background:#C9A227;border-radius:2px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:10px;color:#1C1C1B;flex-shrink:0;">1</div><span style="font-size:11px;font-weight:700;color:#fff;">Knowledge</span><span style="font-size:10px;color:rgba(255,255,255,.4);">Presentation · Theory (Q1–10) · Public Speaking · Meditation (3 mins)</span></div>
+          <div style="display:flex;align-items:center;gap:10px;"><div style="width:22px;height:22px;background:rgba(201,162,39,.2);border:1px solid #C9A227;border-radius:2px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:10px;color:#C9A227;flex-shrink:0;">2</div><span style="font-size:11px;font-weight:700;color:#fff;">Technical</span><span style="font-size:10px;color:rgba(255,255,255,.4);">Techniques (4+5+4) · Chon-Ji &amp; Dan-Gun · Combinations (×3)</span></div>
+          <div style="display:flex;align-items:center;gap:10px;"><div style="width:22px;height:22px;background:rgba(201,162,39,.2);border:1px solid #C9A227;border-radius:2px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:10px;color:#C9A227;flex-shrink:0;">3</div><span style="font-size:11px;font-weight:700;color:#fff;">Physical</span><span style="font-size:10px;color:rgba(255,255,255,.4);">Sparring (1 round, 1 min) · Fitness (5 exercises)</span></div>
+          <div style="display:flex;align-items:center;gap:10px;"><div style="width:22px;height:22px;background:rgba(201,162,39,.2);border:1px solid #C9A227;border-radius:2px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:10px;color:#C9A227;flex-shrink:0;">4</div><span style="font-size:11px;font-weight:700;color:#fff;">Power</span><span style="font-size:10px;color:rgba(255,255,255,.4);">Breaking (1 technique, 1 board — Side Kick or Elbow Strike)</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="pfoot"><span></span><span>London TKD · Advanced Classes</span><span class="pn">21</span></div>
+  </div>
+</div>
+
+<div class="sl">Spread 11 — Final Spread: Alex + Pillar Tips (p.22) + BB Attributes Infographic (p.23)</div>
+<div class="spread">
+
+  <!-- LEFT p.22: White background — Alex message top third + four pillar tips bottom -->
+  <div class="page">
+    <div class="jt"><span class="a">A final word</span><span class="b">from Alex.</span></div>
+    <div class="rule"></div>
+    <div class="pc" style="padding-bottom:0;overflow:hidden;">
+      <!-- Top third: Alex message -->
+      <div style="display:flex;gap:14px;align-items:flex-start;margin-bottom:12px;">
+        <div style="width:110px;height:140px;background:#4a6fa520;border:2px dashed #4a6fa560;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#4a6fa5;letter-spacing:.06em;">ALEX</div><div style="font-size:8px;color:#4a6fa599;text-align:center;padding:0 4px;line-height:1.3;">Bowing</div></div>
+        <div style="flex:1;">
+          <div class="bub bub-l" style="margin-bottom:8px;"><p>You made it to Advanced Classes because you earned it. The students who reach Black Belt are not always the most naturally talented — they are the ones who keep showing up, keep pushing, and never decide that good enough is good enough.</p></div>
+          <p class="attrib">— Alex, 4th Degree Black Belt</p>
+        </div>
+      </div>
+      <!-- Bottom two-thirds: four pillar tips -->
+      <div style="font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#6F6F6E;margin-bottom:8px;">Alex's tips — one for each pillar</div>
+      <div style="display:flex;flex-direction:column;gap:4px;flex:1;">
+        <div style="background:#F4F4F3;padding:10px 12px;border-top:3px solid #1C1C1B;flex:1;display:flex;gap:10px;align-items:flex-start;">
+          <div style="width:52px;height:80px;background:#4a6fa520;border:2px dashed #4a6fa560;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#4a6fa5;letter-spacing:.06em;">ALEX</div><div style="font-size:8px;color:#4a6fa599;text-align:center;padding:0 4px;line-height:1.3;">Bowing</div></div>
+          <div style="flex:1;">
+            <div style="font-size:11px;font-weight:900;color:#1C1C1B;letter-spacing:.04em;margin-bottom:5px;">SPARRING</div>
+            <p style="font-size:12px;font-weight:900;color:#E30513;line-height:1.4;margin-bottom:6px;font-style:italic;">"The student who stays calm controls the fight."</p>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:3px;">
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>Keep your guard up at all times</div>
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>Move your feet, don't stand still</div>
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>Breathe — panic makes you slower</div>
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>Pick your moment before attacking</div>
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>One technique at a time, clean</div>
+            </div>
+          </div>
+        </div>
+        <div style="background:#F4F4F3;padding:10px 12px;border-top:3px solid #1C1C1B;flex:1;display:flex;gap:10px;align-items:flex-start;">
+          <div style="width:52px;height:80px;background:#4a6fa520;border:2px dashed #4a6fa560;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#4a6fa5;letter-spacing:.06em;">ALEX</div><div style="font-size:8px;color:#4a6fa599;text-align:center;padding:0 4px;line-height:1.3;">Attention</div></div>
+          <div style="flex:1;">
+            <div style="font-size:11px;font-weight:900;color:#1C1C1B;letter-spacing:.04em;margin-bottom:5px;">PATTERNS</div>
+            <p style="font-size:12px;font-weight:900;color:#E30513;line-height:1.4;margin-bottom:6px;font-style:italic;">"Practise until you can't get it wrong."</p>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:3px;">
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>Slow practice beats fast guessing</div>
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>Say each step out loud as you train</div>
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>Know which stance each step uses</div>
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>Run it daily the week before grading</div>
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>If you hesitate on a step, drill it</div>
+            </div>
+          </div>
+        </div>
+        <div style="background:#F4F4F3;padding:10px 12px;border-top:3px solid #1C1C1B;flex:1;display:flex;gap:10px;align-items:flex-start;">
+          <div style="width:52px;height:80px;background:#4a6fa520;border:2px dashed #4a6fa560;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#4a6fa5;letter-spacing:.06em;">ALEX</div><div style="font-size:8px;color:#4a6fa599;text-align:center;padding:0 4px;line-height:1.3;">Bowing</div></div>
+          <div style="flex:1;">
+            <div style="font-size:11px;font-weight:900;color:#1C1C1B;letter-spacing:.04em;margin-bottom:5px;">LEADERSHIP</div>
+            <p style="font-size:12px;font-weight:900;color:#E30513;line-height:1.4;margin-bottom:6px;font-style:italic;">"You don't need a badge to lead — just start."</p>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:3px;">
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>Arrive early, leave last</div>
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>Encourage students below you</div>
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>Ask questions in class</div>
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>Never take the easy option in training</div>
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>Your attitude sets the standard</div>
+            </div>
+          </div>
+        </div>
+        <div style="background:#F4F4F3;padding:10px 12px;border-top:3px solid #1C1C1B;flex:1;display:flex;gap:10px;align-items:flex-start;">
+          <div style="width:52px;height:80px;background:#4a6fa520;border:2px dashed #4a6fa560;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#4a6fa5;letter-spacing:.06em;">ALEX</div><div style="font-size:8px;color:#4a6fa599;text-align:center;padding:0 4px;line-height:1.3;">Attention</div></div>
+          <div style="flex:1;">
+            <div style="font-size:11px;font-weight:900;color:#1C1C1B;letter-spacing:.04em;margin-bottom:5px;">BREAKING</div>
+            <p style="font-size:12px;font-weight:900;color:#E30513;line-height:1.4;margin-bottom:6px;font-style:italic;">"Technique breaks the board. Not strength."</p>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:3px;">
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>Measure your distance every time</div>
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>Show your attacking tool clearly</div>
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>Commit fully — no half-attempts</div>
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>Hip rotation generates the power</div>
+              <div style="font-size:11px;color:#3A3A3A;padding-left:11px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#1C1C1B;">·</span>Trust the training you have done</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="background:#1C1C1B;padding:10px 14px;border-left:3px solid #E30513;display:flex;gap:12px;align-items:center;margin-top:6px;flex-shrink:0;">
+        <div style="width:40px;height:52px;background:#4a6fa520;border:2px dashed #4a6fa560;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;"><div style="font-size:9px;font-weight:900;color:#4a6fa5;letter-spacing:.06em;">ALEX</div><div style="font-size:8px;color:#4a6fa599;text-align:center;padding:0 4px;line-height:1.3;">Bowing</div></div>
+        <div>
+          <p style="font-size:11.5px;font-weight:900;color:#fff;font-style:italic;line-height:1.4;margin-bottom:2px;">"You have done the work. You know what is required. Now go and earn it."</p>
+          <p style="font-size:9px;font-weight:700;color:rgba(255,255,255,.5);">— Alex, 4th Degree Black Belt</p>
+        </div>
+      </div>
+    </div>
+    <div class="pfoot"><span class="pn">22</span><span>London TKD · Advanced Classes</span><span></span></div>
+  </div>
+
+  <!-- RIGHT p.23: For Parents & Guardians — dark background -->
+  <div class="page" style="background:#1C1C1B;">
+    <div style="padding:20px 24px 0;">
+      <div style="font-size:9px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#C9A227;margin-bottom:6px;">For Parents &amp; Guardians</div>
+      <div style="font-size:9px;color:rgba(255,255,255,.35);font-style:italic;margin-bottom:12px;">This page is for your parent or guardian — pass it on.</div>
+      <div style="width:28px;height:2px;background:#C9A227;margin-bottom:12px;"></div>
+    </div>
+    <div class="pc" style="padding-top:0;display:flex;flex-direction:column;justify-content:space-between;gap:4px;padding-bottom:8px;">
+      <p style="font-size:11px;color:rgba(255,255,255,.7);line-height:1.6;margin-bottom:0;">Your son or daughter has earned a place in Advanced Classes — a genuine achievement. This page answers the questions we hear most often and explains how you can best support them on the final stretch to Black Belt.</p>
+      <div style="background:rgba(255,255,255,.06);border-left:3px solid #C9A227;padding:8px 13px;">
+        <div style="font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.1em;color:#C9A227;margin-bottom:4px;">Classes &amp; Structure</div>
+        <p style="font-size:10.5px;color:rgba(255,255,255,.65);line-height:1.55;margin:0;">Advanced Classes run for 60 minutes — up from 45 at beginner level. The programme runs in 3-month cycles with a grading at the end of each. Most students attend once a week, though some academies offer twice-weekly classes.</p>
+      </div>
+      <div style="background:rgba(255,255,255,.06);border-left:3px solid #C9A227;padding:8px 13px;">
+        <div style="font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.1em;color:#C9A227;margin-bottom:4px;">The Path to Black Belt Grading</div>
+        <p style="font-size:10.5px;color:rgba(255,255,255,.65);line-height:1.55;margin:0;">Once a student reaches Red Belt Double Black Stripe, they are invited to a <strong style="color:#fff;">Black Belt Assessment</strong>. Assessments run twice a year (Spring and Autumn). If passed, the student is invited to their grading 3 months later. Gradings run Summer and Winter.</p>
+      </div>
+      <div style="background:rgba(255,255,255,.06);border-left:3px solid #C9A227;padding:8px 13px;">
+        <div style="font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.1em;color:#C9A227;margin-bottom:4px;">If a student doesn't pass first time</div>
+        <p style="font-size:10.5px;color:rgba(255,255,255,.65);line-height:1.55;margin:0;">A high percentage of students do not pass their Assessment on the first attempt — this is completely normal. They wait 6 months before the next assessment. Please help frame this positively: it is an opportunity to demonstrate the perseverance a Black Belt requires.</p>
+      </div>
+      <div style="background:rgba(255,255,255,.06);border-left:3px solid #C9A227;padding:8px 13px;">
+        <div style="font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.1em;color:#C9A227;margin-bottom:4px;">Attendance &amp; consistency</div>
+        <p style="font-size:10.5px;color:rgba(255,255,255,.65);line-height:1.55;margin:0;">Regular attendance is the single biggest factor in a student's progress. If your child needs to miss a class, let their instructor know — we will always help them catch up.</p>
+      </div>
+      <div style="background:rgba(255,255,255,.06);border-left:3px solid #C9A227;padding:8px 13px;">
+        <div style="font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.1em;color:#C9A227;margin-bottom:4px;">Grading costs &amp; questions</div>
+        <p style="font-size:10.5px;color:rgba(255,255,255,.65);line-height:1.55;margin:0;">Grading fees are communicated in advance by email. Contact us at <strong style="color:#fff;"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="e189848d8d8ea18d8e8f858e8fcc958a85cf828ecf948a">[email&#160;protected]</a></strong> or visit <strong style="color:#fff;">london-tkd.co.uk</strong></p>
+      </div>
+      <div style="background:rgba(255,255,255,.06);border-left:3px solid #C9A227;padding:8px 13px;">
+        <div style="font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.1em;color:#C9A227;margin-bottom:4px;">How to support your child at home</div>
+        <p style="font-size:10px;color:rgba(255,255,255,.55);line-height:1.5;margin-bottom:5px;">Ask these three questions regularly in the weeks before a grading:</p>
+        <div style="display:flex;flex-direction:column;gap:3px;">
+          <div style="font-size:10px;color:rgba(255,255,255,.65);padding-left:14px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#C9A227;font-weight:900;">1.</span><strong style="color:#fff;">Can you show me your pattern?</strong> — builds the habit of practising from memory.</div>
+          <div style="font-size:10px;color:rgba(255,255,255,.65);padding-left:14px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#C9A227;font-weight:900;">2.</span><strong style="color:#fff;">Do you know all ten theory questions?</strong> — quiz them using page 13 of this booklet.</div>
+          <div style="font-size:10px;color:rgba(255,255,255,.65);padding-left:14px;position:relative;line-height:1.45;"><span style="position:absolute;left:0;color:#C9A227;font-weight:900;">3.</span><strong style="color:#fff;">Have you done your fitness this week?</strong> — all five exercises can be done at home in under ten minutes.</div>
+        </div>
+      </div>
+    </div>
+    <div class="pfoot df"><span></span><span>London TKD · Advanced Classes</span><span class="pn" style="color:rgba(255,255,255,.22);">23</span></div>
+  </div>
+</div>
+
+<div class="sl">Back Cover — page 24 (standalone)</div>
+<div style="width:620px;height:877px;background:linear-gradient(160deg,#e2e2e0 0%,#c6c6c4 100%);box-shadow:0 8px 40px rgba(0,0,0,.3);display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;">
+  <div style="text-align:center;padding:40px;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+    <div style="font-size:13px;font-weight:900;letter-spacing:.28em;color:rgba(0,0,0,.3);text-transform:uppercase;margin-bottom:8px;">LONDON</div><div style="font-size:80px;font-weight:900;color:#E30513;letter-spacing:-.01em;line-height:.88;margin-bottom:8px;">TKD</div>
+    <div style="width:40px;height:3px;background:#1C1C1B;margin:0 auto 16px;"></div>
+    <div style="font-size:11px;color:rgba(0,0,0,.4);letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px;">Advanced Classes</div>
+    <div style="font-size:10px;color:rgba(0,0,0,.3);letter-spacing:.06em;">Red Belt → 1st Degree Black Belt</div>
+  </div>
+  <div style="padding:20px 40px 28px;width:100%;text-align:center;border-top:1px solid rgba(0,0,0,.12);">
+    <div style="font-size:15px;font-weight:900;color:#1C1C1B;letter-spacing:.02em;margin-bottom:14px;">Your Black Belt is waiting.</div>
+    <div style="font-size:10px;color:#1C1C1B;font-weight:700;margin-bottom:4px;">london-tkd.co.uk</div>
+    <div style="font-size:
